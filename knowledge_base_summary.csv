@@ -1,0 +1,3987 @@
+threadId,subject,domain,category,categories,num_messages,customer_first_message,agent_resolution
+19c493a23dcda44d,Annual Renewal - Hiver and Buzzmonitor,buzzmonitor.com.br,Billing & Renewal,Billing & Renewal; Permissions & Users,29,"Hi!
+
+We have the following message in our new hiver account:
+
+“Hiver Free trial is about to end in 1 day”
+
+We need your help to keep the account running.
+Can you check for us, please?
+
+Att,
+
+*José Camara*Finance Manager","Sure, I understand. Let me know once budget opens up and I'm happy to
+revisit the best rates available at that time.
+
+*Book a meeting with me!
+*"
+19c9a4399d7f799a,Hiver customer success introduction,omtprints.com,Shared Inbox & Email,Shared Inbox & Email; Reports & Analytics,27,"Hey, im getting setup right now on my own, Ill let you know if I run into
+any roadblocks","Hi Mike,
+
+I completely understand your frustration, and I’m really sorry that your
+experience so far has felt this way. This is definitely not the experience
+we want you to have.
+
+From the last time we connected, the knowledge base issue was resolved and
+we had aligned on moving forward with AI Tasks — I had also set up the
+session with Suraj to help with that. I wasn’t aware of the additional
+issues you’ve been running into since then, so thank you for calling them
+out.
+
+It sounds like you’ve been spending more time troubleshooting than actually
+using Hiver, which shouldn’t be the case. If you could outline the issues
+you’re currently facing (especially around sending addresses, shared inbox
+behavior, tagging, etc.), I’ll personally help troubleshoot and get these
+resolved for you as quickly as possible. I can also coordinate directly
+with our support/product team where needed so you don’t have to spend more
+time going back and forth.
+
+Happy to jump on a call as well — we can fix the "
+19d53721757ca2a1,Lead Assignment,cardinaltrans.com,Billing & Renewal,Billing & Renewal; Trial & Account,21,"Ok, thank you.","Hey Kim,
+
+Following up on this, wondering if you're interested in the 30% discount on
+Elite Annual for $59.5/u/mo. Unfortunately, we're unable to continue
+offering the functionality beyond Apr 29th.
+
+Looking forward to hearing from you.
+
+*Book a meeting with me
+*"
+19cdd8182e9419b5,Hiver Support | Shinesty.com | Needing Netsuite Integration,shinesty.com,Billing & Renewal,Billing & Renewal; Training & Demo,20,"Hi Raghav,
+
+Thank you for your response. We initially selected the Growth plan because
+we are currently a small team, and it indicated that both NetSuite and
+Shopify were available integration options.
+[image: Screenshot 2026-03-12 at 9.25.46 AM.png]
+
+I’m going to loop in my boss, Shelly, so she can review the information you
+shared.
+
+Thank you again for your help.","Hi Raghav,
+
+We have activated the Pro trial."
+19d6a20e5123ffd0,Hiver Training & Recording,gusto.com,Reports & Analytics,Reports & Analytics; Bug / Issue,16,"Thanks Raghav, enjoy your time off!
+
+Hi Sommsubhra + Eric, thanks for reaching out. Had a bug I wanted to flag -
+attachment uploads are not working within the notes/activity log on the
+right navigation panel. Can you look into this?","That works, sent over an invite for tomorrow. Talk soon!
+
+*Book a meeting with me!
+*"
+19d21416fed264f9,Hiver Support | omtprints.com | Knowledge Base,omtprints.com,Bug / Issue,Bug / Issue; Permissions & Users,15,"I was told I can only have an internal or external, I cannot have both? was
+that wrong information?","Hi Mike,
+
+I hope you’re doing well.
+
+I just wanted to check in regarding the name display issue. Were you able to update the contact details in Gmail and see any changes?
+
+If you’re still noticing the same behaviour, we can take a closer look together on a quick call and get this sorted.
+
+Please feel free to share an update whenever convenient. We’re here round the clock and happy to help."
+19d1e8c9bfa4897c,Hiver chat followup | Enerworld (API Integration),enerworld.com,Automation & Rules,Automation & Rules; Integrations,14,"Hi Basit,
+I wanted to outline two specific workflow scenarios we are trying to implement using Hiver Automations and API capabilities, and also clarify a pricing concern we’re facing.
+
+1. New Inbound Email → External Routing → Assignment & Tagging
+
+Our goal for new inbound conversations is:
+
+When a new email is received, trigger an automation
+Send an API request to our system including:
+
+From email
+Extracted fields (e.g., Quote ID, Customer Name)
+
+Our system determines:
+
+The correct rep to assign
+The appropriate tags to apply
+
+Then Hiver applies:
+
+Assignment to the selected rep
+Tagging based on our system’s decision
+
+Questions:
+
+Can we reliably pass both native and extracted/custom fields in the automation payload?
+Can Hiver support this pattern where our system is the decision engine and Hiver executes assignment/tagging via API?
+Are there any limitations around timing, field availability, or automation triggers we should be aware of?
+
+2. Reply Email → Availability Check → Conditional","Hey Albert,
+
+Sure thing, moved us to 1:45 PM EST
+
+*Book a meeting with me!
+*"
+19cc9ed1bdc75b60,Views / Logs,nestpmmoncton.com,Reports & Analytics,Reports & Analytics; Bug / Issue,12,"Hi Aishwarya,
+
+Hope all is well. Thank you again for your help on Saturday.
+
+I did not get an update from the engineering team yesterday (Monday). Would
+it be possible to get an update on this ? The issue has not been resolved
+yet.","Hi JM,
+
+Thank you for letting us know. Have a great week!"
+19c0de6541e94f4e,Hiver chat followup | MatheConsulting (Woo Commerce),mathesconsulting.de,Integrations,Integrations; Billing & Renewal,13,"Thank you for the update.
+Please let me know as soon as you have more information.
+________________________________","Hi Noman,
+
+Could you please book a call with us using this link? That way, we can walk through the steps together, gather the necessary information, and check with our product team.
+
+Looking forward to speaking with you."
+19c97cc440ac90ce,Hiver Support | ahexpertise.com.au | Old email import,ahexpertise.com.au,Import & Migration,Import & Migration; Billing & Renewal,12,"Thanks Abraham I've booked you in this morning AUS time.
+
+See you soon.
+Michael","Hi Michael,
+
+You’re most welcome, happy to help!
+
+Just to let you know, our billing team has already processed the $126 engineering charge using the card on file, so that part is all taken care of.
+
+Please feel free to reach out if you or your team need anything else with Hiver."
+19c7ccc75dcc8ee3,Hiver Sync Check,reverealtors.com,Bug / Issue,Bug / Issue; Integrations,12,"Hi there,
+
+Thanks for reaching out to Rêve Support — we’ve received your message, and
+a support ticket has been created.
+
+A member of our Operations team will review your request and get back to
+you as soon as possible. Tickets are handled in the order received, with
+priority given to time-sensitive transaction issues.
+
+If you need to add details or attachments, you can simply reply to this
+email and they’ll be added to your ticket.
+
+Thanks for your patience, and we’ll be in touch shortly.
+—
+Rêve | Realtors
+Operations & Support Team
+
+--
+Understanding Your Agency Relationship
+
+*Our team will
+never request wiring instructions or bank details via email. If you receive
+any email suggesting updated wiring instructions or bank details -
+purportedly from our team or a third party - it may be FRAUD. Please do not
+comply with such requests. Immediately inform us and alert all relevant
+parties. While the title company or other third parties may send you
+legitimate wiring instructions, always con",Thank you!
+19d8c65e7361a507,Hiver Follow up,flexport.com,Bug / Issue,Bug / Issue; Reports & Analytics,11,"Hello Saleena.
+
+Here it is!
+Let me know pls.","Hi Alfredo,
+
+No problem at all. Thank you for letting us know.
+
+Have a great weekend!"
+19c7777b1b838717,"enable elite trial, co, & pi2sm",,Trial & Account,Trial & Account; Training & Demo,11,,"Hi Raghav,
+
+Sure, we’ll go ahead and extend the trial until the end of April.
+
+Regarding the escalated trackers, it’s still not implemented and is currently logged as a feature request.
+
+Please let me know if you need anything else."
+19d1ad1b6952ab12,6th mailbox,storytel.com,Billing & Renewal,Billing & Renewal; Shared Inbox & Email,11,"Hello!
+Not sure who our account manager is now, instead of Leander. So I'm sending
+this request here.
+
+We just stumbled upon a problem with a limitation in our current plan
+We need to set up a new Hiver mailbox along with around 5 new Hiver users.
+However, we cannot do this since we got an error message saying our current
+plan only supports 5 mailboxes, and it forces us up to the next license
+plan.
+
+The cost jump to the next plan is way too high to justify the need of just
+another mailbox and I don't have enough in my budget anyhow.
+Is there any way around this? Could you make an exception and let us create
+another mailbox? Or at least just charge us extra for this additional
+mailbox, without forcing us up to the next license plan
+
+Many thanks in advance
+
+--
+Michael Amiri
+
+IT Operations Manager
+
+Cell +46 722 03 05 24
+www.storytel.com
+
+Storytel Sweden AB
+
+Box 24167
+
+104 51 Stockholm
+
+Visiting address: Tryckerigatan 4, 111 28 Stockholm","Hey Michael,
+
+Unfortunately, our back-end systems don't support unlocking individual
+features or limits outside the hard-coded plan tiers. Being mindful of the
+significant discount your team already receives on our Pro plan, upgrading
+to the Elite tier is the only option at this time to unlock the 6th mailbox
+alongside any other functionality you might need.
+
+I understand your predicament but unfortunately, the best we can offer is a
+time-bound high discount for our Elite tier ($42.5/u/mo) expiring at the
+end of the day today.
+
+*Book a meeting with me!
+*"
+19cded614c29a8b3,Hiver support | animationmentor.com | Verification of custom domain,animationmentor.com,Custom Domain & Setup,Custom Domain & Setup; Bug / Issue,11,"Hey Suhas,
+
+Yeah they have added the value. Below are the values he's configured
+
+[image: image.png]
+.
+
+Stephen","Hi Stephen,
+
+I’m able to successfully access the Customer Portal hosted on your custom domain: https://help.animationmentor.com/
+
+It looks like everything is working as expected from our end now.
+
+With your confirmation, I’ll go ahead and close this case. If you’re still seeing anything that doesn’t look right, just let me know and I’ll be happy to take a closer look."
+19cd9dd35421a374,"Upgrade to Elite, Omni, Tiered",,Billing & Renewal,Billing & Renewal; Trial & Account,11,,"Thanks for sharing that, Raghav. I will keep you posted on the progress of this task.
+
+Hi Vilas,
+Could you please proceed with processing the refund for this customer based on our discussion here?
+
+Hi Desh,
+Could you please update the billing cycle for this customer to reflect Elite Monthly instead of Elite Annual, so as to avoid any confusion going forward?
+
+If you have any questions please let me know."
+19c473617a8a2b04,Hiver follow-up | Aircall (thelibraryladdercompany.co.uk),thelibraryladdercompany.co.uk,Integrations,Integrations; Reports & Analytics,11,"Hi,
+
+24hours have passed and no update from you on the unused aircall
+integration in hiver.
+
+Regards, Jess
+
+*Jessica Davis*
+
+Founder & Managing Director
++44 (0)1242 503019
+www.llcompany.co.uk
+
+-
+
+E S T . 2 0 1 6
+
+L L C O M P A N Y
+
+Q U A L I T Y D E C O R P R O D U C T S
+
+-
+
+This email and any attachments are confidential and intended solely for the
+recipient. The Library Ladder Company Ltd accepts no liability for any
+damage caused by software viruses and recommends you carry out your own
+virus checks.
+
+-","Hi Jessica,
+
+Thank you for letting us know, have a great day!"
+19c5b96245a03393,Hiver Support | liftschools.org | Automation issue,liftschools.org,Automation & Rules,Automation & Rules; Shared Inbox & Email,11,"Hello, the ID is MIME-Version: 1.0
+
+Date: Sat, 14 Feb 2026 08:47:03 +0000
+Message-ID: <CAMJmBmsLpTc5_0uy4Z5EgU8qUOspQX4HiT74Bihh5Ld4pdM3wQ@mail.gmail.com>
+Subject: tesing- ignore","Hi Gilda,
+
+We checked our logs, but they show that this particular email was trashed, so we are unable to troubleshoot the behavior. Could you please add the conversation back to the Shared Inbox, or provide the Message-ID for a different email where the automation didn't fire as expected?"
+19d52e231cf0d7a3,Hiver - Your credit card was declined,rentor.com,Billing & Renewal,Billing & Renewal; Trial & Account,10,We canceled service,"Hi Darus,
+
+Thank you for your continued patience while we reviewed this.
+
+I’m writing to confirm that the charges have now been fully refunded. Hope
+it is reflected at your end. This occurred during an internal transition
+period, as the previous Customer Success Manager moved on unexpectedly and
+we were in the process of taking over the account.
+
+We sincerely regret the inconvenience this may have caused and appreciate
+your understanding."
+19d44b7faea725bd,Add 5 user bucket/charge or issue invoice,grexit.com,Billing & Renewal,Billing & Renewal; Permissions & Users,10,Done.,"Vilas, over to you.
+
+Send new invoice based on this:"
+19c2f86b970eb355,Enable Pro trial,,Trial & Account,Trial & Account; Billing & Renewal,10,,"Hi Raghav,
+
+The Elite plan related trial was previously enabled and has now been extended by another 2 weeks as requested.
+
+The calendar event has also been created."
+19b9a4c6363df34f,[EXTERNAL] Re: Hiver Support | cloud.upwork.com | Re: Issue with Hiver notification window,upwork.com,Bug / Issue,Bug / Issue; Custom Domain & Setup,10,"Hi Harsha,
+
+There are no changes to the issue I encountered.","Hi Krista,
+
+I just wanted to check in and see if you were able to connect with your IT team regarding the WebSocket connection we discussed earlier.
+
+If they’ve had a chance to review the endpoint and make any changes, please let us know how things look on your end. We’ll be happy to continue troubleshooting if needed.
+
+Looking forward to your update."
+19c4c26239a54aa0,Details needed to investigate reported email issues | Hiver Support,southwestsales.com,Bug / Issue,Bug / Issue; Reports & Analytics,10,"Hi!
+
+Attached is the document.
+
+Thanks🎊🌞,
+Imani Rawson
+Southwest Sales
+irawson@southwestsales.com
+O: 972-881-8757
+[cid:658b59da-4c66-4b71-8ddf-181b9e4259fc]
+________________________________","Hi Imani,
+
+I tried to replicate the issue on my end, but I wasn’t able to. Could you please check if your Chrome browser is up to date and then perform a hard refresh?
+
+Here’s how:
+1. For Windows: Hold down Ctrl and press F5.
+2. For Mac: Hold ⇧ Shift and click the Reload button, or hold down ⌘ Cmd and ⇧ Shift and then press R.
+
+If the issue continues, please start a chat using this link or schedule a call with us using this link. We will resolve it as soon as we can.
+
+Thank you for your understanding."
+19d42d370880d012,Transcript for Chat #1849,regalrose.co.uk,Integrations,Integrations; Bug / Issue,9,"Hey,
+
+Thank you for the update.
+I am just reaching back out as we are still having issues with the
+sync. Attached is a screenshot showing the 'unassigned' folder but all
+emails have a user tag, this being 'Aimee'
+
+Please can this be looked into again?","Hi Evie,
+
+We're glad to hear that your sync is back to normal! Thanks for the heads-up, and we're here to help if anything else comes up."
+19d2b64e8d0d4bea,Re-sending - Hiver Billing Issues,lovelystay.com,Permissions & Users,Permissions & Users; Billing & Renewal,9,Thanks a lot Sommsubhra.,"Hey Luis,
+
+Seems like there are still 16 active users on the account, could you please
+reverify and have 1 user removed so we can process the transition?
+
+*Book a meeting with me!
+*"
+19cb3da77536438d,Hiver Follow up | Travelist (Email sync),travelist.pl,Integrations,Integrations; Reports & Analytics,9,"Hi,
+
+Any update on the issue?
+[image: Image]
+Daria Betcher
+Product Manager Associate
+*+48 733 444 716*
+daria.betcher@travelist.pl
+al. Armii Ludowej 26, 00-609 Warszawa
+[image: -]
+
+wt., 3 mar 2026 o 14:19 <support@hiverhq.com> napisał(a):","Appreciate the heads-up, Daria! We're glad we could help bring some clarity to the situation."
+19c52c25e745aebc,Hiver Support,vms.ie,Shared Inbox & Email,Shared Inbox & Email; Billing & Renewal,9,Thank you both for your help,"Hi Mike,
+
+Thank you for your reply. Looking forward to working with you."
+19cd9cf54219d286,Upgrade to Elite,grexit.com,Billing & Renewal,Billing & Renewal; Training & Demo,8,"Hi Raghav,
+
+I have updated the subscription details in Chartmogul, and we have not
+charged the excess money, so no refund is due.","No problem, thanks!
+
+*Book a meeting with me!
+*"
+19c7863088bdca6f,Hiver Support | billboardsetcinc.com | External to Internal KB Conversion,billboardsetcinc.com,Permissions & Users,Permissions & Users; Shared Inbox & Email,8,"Oh that is great news! Just in time too. An employee left, and I do not
+want them to have access to my Knowledge Base.
+Anytime is good with us! If the conversion will make my KB inactive, you
+might do it after 5 Central Time. How long does this take?
+
+[image: photo]
+
+Rebecca
+Owner, Billboards Etc.
+
+580-326-1660 | rebecca@billboardsetcinc.com
+
+billboardprints.com
+
+[image: linkedin]
+
+[image: facebook]
+
+[image: instagram]
+
+[image: Leave Feedback App]
+
+Share the Love: Review us to help the team score cool perks and bragging
+rights!
+
+[image: __tpx__]","Hi Rebecca,
+
+You're very welcome. Glad we could help.
+
+Please take your time and have a safe trip. Whenever you get a chance to review it, feel free to reach out if you need any assistance."
+19c6ba4afc5f01c4,Hiver License Upgrade,twheels.ch,Trial & Account,Trial & Account; Billing & Renewal,7,"Hey Rakesh, yeah it has been reactivated for two days but it has still
+nobody has contacted us regarding the subscription.","Hey Manuel,
+
+Appreciate your time on the call. Unfortunately, I'm still waiting to hear
+back from our finance team with an update on the 4-mo pending payments
+piece. To ensure that you can continue leveraging Hiver till I have a
+resolution, @Hiver Support <support@hiverhq.com> can we have a 1-week
+extension applied to the ""in-novate.ch"" account, expiring on Mar 6th.
+
+Please drop a confirmation to Manuel here once processed, thanks.
+
+*Book a meeting with me!
+*"
+19c8c4e48bc62d68,Hiver Support | Hellorache.com | Email Sync Issue,hellorache.com,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,8,"Hi Aishwarya,
+Thanks for looking into it. I assume that forwarding the email to
+support@hellorache.com would create a new email thread. Is that correct?
+Kind regards,Leo Leo Gerilla Client Operations Manager Hello Rache // Temark
+International Inc. t. (520) 274-1477 Ext. 103 p. (520) 585-5855 e.
+leo@hellorache.com a. 4990 E Mediterranean Drive, Suite D, Sierra Vista, AZ
+85635","You are most welcome Leo :)
+
+If you need us for anything, we are always here for you and just a message away.
+
+Wishing you a lovely day ahead."
+19c57db2b1677149,Hiver & Michael with Twobliving.com-1,twobliving.com,Billing & Renewal,Billing & Renewal; Training & Demo,8,"Thank you. Confirming if we decide not to move forward, our card will be
+refunded for the annual charge? I was not expecting us to be charged for a
+the whole year until we went through this first month period.
+
+Michael Price
+
+2B Living Property Management | Director of Property Management
+
+michael@twobliving.com | 415-722-0058 (direct)
+
+DRE# 02037107
+
+LinkedIn
+
+*Resident Services: *residentservices@twobliving.com | (650) 763-8552
+
+www.twobliving.com
+626 El Camino Real, San Carlos, CA (HQ), 2744 11th St. E05, Oakland, CA
+94601
+[image: facebook]
+[image: linkedin]
+[image: instagram]
+Join Our Team - Best Place to Work and Fastest Growing","Hey Michael,
+
+That's great to hear & yes, would love to meet. Could you send over some
+preferences for a zoom next week?
+
+*Book a meeting with me!
+*"
+19d4f5fc95969608,Hiver follow-up | librinova.com (Auto Responder),librinova.com,Shared Inbox & Email,Shared Inbox & Email; Automation & Rules,7,"Hello,
+
+Thanks for your response.
+
+We did try your automation on our shared inbox auteurs@librinova.com and it
+seems to work fine, thank you !
+
+But if I send an email to auteurs@librinova.com with subject ""Please help
+me with this"", the Replay has exactly the same subject and I would prefer
+it to be ""Re: Please help me with this"". Is it possible to do that ?
+
+Thanks for your help.","Hi Thomas,
+
+Thank you for confirming.
+
+I’ve gone ahead and logged this as a feature request with our product team to support adding a “Re:” prefix to subject lines in automated replies.
+
+We appreciate you taking the time to share this, it’s valuable input and helps us improve the product.
+
+Please feel free to reach out if there’s anything else I can assist you with."
+19d080c0a3f5e700,Hiver Support | pharmachieve.org | Shopify Integration,pharmachieve.org,Integrations,Integrations; Trial & Account,7,"Hi Abarham
+
+Just wondering if you have a response yet on how we can access a different
+Shopify store depending on the inbox?","Hi Hooman,
+
+I wanted to share a quick update here — this has now been enabled on your account.
+
+You should be able to connect and manage both Shopify stores across the respective Hiver inboxes as intended. Please go ahead and verify this from your end and let us know if everything looks good or if you need any help with the setup."
+19c7b76ef9ffbd33,Hiver follow-up | feverup.com (Automation),feverup.com,Automation & Rules,Automation & Rules; Reports & Analytics,7,"Hi Sonali and Badri,
+
+Thank you for this and apologies for my delayed response, your email
+somehow got buried in my inbox and I missed it.
+
+I've checked in with Luc to see if he's been having any further issues and
+will let you know his feedback.
+
+In the meantime, it would be great if we could find out more about Hiver's
+recently introduced AI features and other time-saving features that could
+be helpful for us. Could we book a demo to walk me through these?","Hi Hannah,
+
+Following up on my previous email. Did you get a chance to check it?"
+19d49cb843a68904,Hiver follow-up | foxcarriers.com (Email sending),foxcarriers.com,Bug / Issue,Bug / Issue; Reports & Analytics,7,"Hi team!
+
+Everything is working fine for me right now.","Hi Aiden,
+
+Thank you for the update—I’m glad to hear everything is working well now.
+
+Please feel free to reach out on this thread if the issue comes up again. I’ll be happy to assist.
+
+Have a great day ahead!"
+19d263f1df3c2ff7,Hiver Support | Hellorache.com | Confidential email,hellorache.com,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,7,"Hi Reshma,
+
+Sharing the Message ID of the auto-reply email linked to message ID
+TYZPR02MB5691AFB983E81618B313E4498149A@TYZPR02MB5691.apcprd02.prod.outlook.com
+.
+
+This reply may also need to be deleted to fully remove the thread. Sharing
+this for your reference in case it needs to be included.
+
+auto-reply message ID:
+CAFfz3yKY0QPyHKOG9Kpx+Jpz_Xmj3h8D9Kq8Ttw_AeFo4R2xuQ@mail.gmail.com","Hi Denyse,
+
+Thank you for the confirmation — I’m glad to hear the message is no longer visible.
+
+Just to reassure you, it will not sync going forward.
+
+Please feel free to reach out if you need any further assistance.
+
+Have a good day ahead!"
+19cd90799012c3d5,Welcome to Hiver,hiverhq.co.in,Uncategorized,Uncategorized,7,Hello 1,
+19beb906e0731252,Hiver follow-up | heliosx.co (HubSpot Automation),heliosx.co,Permissions & Users,Permissions & Users; Automation & Rules,7,"Hi Reshma,
+
+I hope you're well and so sorry for the delay in getting back to you.
+
+I think this may not be working because the contact owners in HubSpot
+aren't set up right. Is there any way the automation will work based on the
+deal owner instead?","Hi Lucy,
+Thanks for your patience while we worked through this.
+
+I’m happy to share that we’ve rolled out an enhancement that addresses your
+requirement. You can now create an automation to automatically assign
+conversations based on the deal owner.
+
+I tested this configuration in my own instance and it’s working as
+expected. I have attached a screenshot for reference kindly follow the same
+automation setup outlined there to replicate the behaviour on your end.
+
+If you run into any questions while setting this up, feel free to reach out
+and I will be happy to help.
+[image: image.png]"
+19d0efe1244f44b4,Hiver follow-up | webarts.com.cy (AI),webarts.com.cy,Trial & Account,Trial & Account; Import & Migration,6,"Hello Shrinivas,
+
+Thanks for the update.
+
+This update is very important to us. We would like to have access as early
+as your alpha Beta.
+
+Currently we are working on an external solution for this but we would
+prefer to do it within hiver","Hi Pantelis,
+
+Hope you’re doing well!
+
+I wanted to share a quick update on the AI Suggested Responses feature. Our product team is still making progress on building the internal knowledge base using your past responses. However, due to a few unexpected roadblocks, the timeline has shifted slightly, and we’re now expecting it to be ready by the end of April.
+
+I completely understand that delays like this can be a bit frustrating, especially when you’re looking forward to getting started, and I truly appreciate your patience here.
+
+As soon as the knowledge base is ready, we’ll walk you through it together to ensure it aligns with your expectations before enabling the feature.
+
+I’ll continue to keep you closely posted on the progress. In the meantime, if there’s anything you’d like to check or discuss, I’m always a message away."
+19d2c9dff5eb7ffe,Hiver Support | nutrient.io | API Error,nutrient.io,Integrations,Integrations; Bug / Issue,6,"Hello Abraham,
+
+I'm on the Operations side and don't have a Hiver login myself. Noël, who
+is one of our Hiver admins, created the API key for me (twice).
+I was able to use the first key on March 26 for several hours while working
+on an AI skill connected to my Claude account for our finance team.
+
+I resolved the issue on March 27 by changing the header (away from your
+legacy method). However, it seems to be giving a 503 error again for both
+my finance teammate and myself.
+
+What is the best way to resolve this issue if you'd like to connect (and I
+only have the API token, not Hiver access)?
+
+Here are some additional details, if helpful.
+
+- *API key being used* — 7cbd...30dec (the one in my .env).
+- *The exact request we're making:*
+
+- Endpoint: GET https://api2.hiverhq.com/v1/tags
+- Auth header: Authorization: Bearer 7cbd...30dec
+- No request body
+
+- *The response we're getting:*
+
+- HTTP 503 Service Temporarily Unavailable
+- HTML body with just ""503 Service Temporarily Unavailable"" — no","Hi Brian,
+
+I’m following up on my previous email to check if you had a chance to review it.
+
+If you have any questions or need further assistance, feel free to let me know—I’ll be happy to help.
+
+Looking forward to your update."
+19d495e823b13c82,Hiver follow-up | aspinline.co.uk (Shopify),aspinline.co.uk,Integrations,Integrations; Reports & Analytics,6,"See attached, thank you.","Hi James,
+
+Thanks for your response, and I’m sorry for the experience here.
+
+I’ve noted your feedback and will review this with the team. I’ll get back to you with an update."
+19d4449c4dc4154d,Hiver follow-up | bynder.com (Privacy Fix),bynder.com,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,6,"Hi Shrinivas,
+
+What update are you looking for?
+
+I cc'd @Wesley Gibson <wesley.gibson@bynder.com> who is our primary Admin.
+
+Or do you mean the people whose messages should be private?","Hi Marie,
+
+That sounds good, please take your time to review this internally. We're here to help anytime if you need any clarification or support along the way."
+19d2737346eefb0e,Hiver support | morinsights.com | Status issue.,morinsights.com,Bug / Issue,Bug / Issue; Automation & Rules,6,Thank you,"Hi Morgan,
+
+I wanted to follow up with an update on the issue you reported regarding emails auto-closed by automation still appearing in the Unassigned/Open view.
+
+The fix has now been applied for your account, and this should resolve the behavior where auto-closed emails continued to show as open for the shared mailbox owner. Going forward, emails processed by automation should reflect the Closed status immediately, as expected.
+
+We’ve validated this on our end, and you should no longer see the delay or inconsistency that was occurring earlier. That said, if you happen to notice anything not behaving as expected, please feel free to let me know and I’ll be happy to take a closer look.
+
+Thank you for your patience while we worked through this."
+19d2637cd4f965b0,Hiver follow-up | CapitalOne.com (All views),capitalone.com,Reports & Analytics,Reports & Analytics; Bug / Issue,6,"Awesome, thanks so much!","Hi Colleen,
+
+I’m glad to share that this issue has now been resolved.
+
+The fix has been successfully rolled out, and you should no longer encounter the side panel UI issue in the “All views” section. If you still notice anything unusual, a quick refresh should help, though it shouldn’t be necessary anymore.
+
+Thank you again for your patience while we worked through this. Please feel free to reach out if anything else comes up — I’m happy to help."
+19d313315541b044,Add 2 day grace period for renewal,grexit.com,Billing & Renewal,Billing & Renewal; Trial & Account,6,"Hi Team,
+
+No need to change the renewal date to 30th March. I have paused the payment
+and the customer will not be charged.
+
+@Raghav Shankar <raghav@grexit.com> Let me know if we are good to charge
+the customer today.","Hi Raghav,
+
+This is done."
+19d24896106d38ca,Hiver - Concerns with Privacy Fix | shycreation.com,shycreation.com,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,6,"Hi Harsha,
+
+I did try it again and looked at the thread from a different user; I see
+that it is working correctly. We will continue to monitor and test.
+
+Here is an additional sample conversation.
+
+<CAFkUOMG+rGMAQrbo0Q=UJ5CBSQjtQ89QHHSypi4WvNwd-MSo5Q@mail.gmail.com>
+<CAMorP5rWOgjmfXNVne7EOgCOGbu+qmiyRhyVhkm=A=_emB-jrg@mail.gmail.com>
+<CAFkUOMEUoQfuke08ZDJxf9SX4ejVsoL57m-C=5+_Cb5A+Ho=oA@mail.gmail.com>","Hi Crystal,
+
+Thank you for sharing those examples and for continuing to monitor this closely — that’s really helpful.
+I took a deeper look at the conversations you shared, and I’d like to clarify what’s happening here.
+
+From what we can see, this behavior is expected and not caused by the recent Privacy fix.
+Here’s what’s going on:
+The initial email in the thread was a private message (sent only between individual users and not to the shared mailbox).
+Later, a reply was sent to the shared mailbox (sales@), which made that part of the conversation public.
+Because of this, the thread now contains both private and public emails.
+What can feel confusing is:
+For users who were part of the original private email (like you and Erna), the entire thread (including the private message) is visible in Gmail.
+However, only the public message is actually synced to the Shared Inbox and visible to other team members.
+So even though it appears like the private email is part of the shared thread, it is "
+19d20bebf0144716,Your receipt from Hiver Inc #2004-7262,askoneguide.com,Trial & Account,Trial & Account; Bug / Issue,6,"Good morning,
+
+We would like to cancel our Hiver Account and subscription. Could you please assist?","Hi Gerard,
+
+Thank you for your note and for sharing the context behind your decision.
+
+I completely understand that your priorities may have shifted, and it’s
+important that your tools align well with the problem you’re solving.
+Before we proceed with the cancellation, I’d really appreciate the
+opportunity to understand a bit more about what you’re looking to address.
+There may be ways we can better support your use case or tailor the setup
+to fit your needs more closely.
+
+If you’re open to it, I’d be happy to connect briefly and explore whether
+we can make this work for you.
+
+That said, I can absolutely assist with the cancellation if you’d prefer to
+proceed. Looking forward to hearing from you.
+
+[image: Logo]
+
+*Saleena Ahmad*Client Relations, Hiver
+www.hiverhq.com | help.hiverhq.com"
+19cd0d6cb2c72b22,Update on your Knowledge Base setup in Hiver | omtprints.com,omtprints.com,Trial & Account,Trial & Account; Bug / Issue,6,"Looping Cole in here. this is not accurate. I really feel like my free
+trial should be extended another 2 weeks, Im not going to begin using this
+without copilot, So im paying for both Hiver and Zendesk right now. Its
+been a week, and while it is said to be resolved it is not, I can only log
+in through omni","Hi Mike,
+
+No problem at all.
+
+In the meantime, have you tried creating the Knowledge Base again? Are you
+still encountering the same issue within the Hiver for Gmail platform?"
+19cd307a8ee80fcb,Hiver Support | Primecarehomecare.com | Omni Setup,,Training & Demo,Training & Demo; Trial & Account,6,,"Hi There,
+
+I am checking in to see if you had the chance to go through our previous email.
+
+If you have any questions, please do not hesitate to contact us.
+
+Have a great day ahead."
+19c7c119f189397d,Hiver Omni: All Assigness views sometimes loads empty,,Reports & Analytics,Reports & Analytics; Bug / Issue,6,,"Hi Niraj,
+
+Just a quick update on this - the fix for the issue where the “All Assignees” view occasionally loads empty while switching between views has now been released.
+
+Please feel free to let us know if you notice this behavior again, and we’ll be happy to investigate further."
+19c6738dc136a709,Hiver chat followup | Winkreports (Missing email in the thread),winkreports.com,Reports & Analytics,Reports & Analytics; Custom Domain & Setup,6,"Hi Basit,
+
+Thank you for your email.
+
+Please find the details below as requested:
+*Message ID (Gmail): *Original Message
+
+Message ID <SY8P282MB45296B355A27D6D913ED7DD8CF60A@SY8P282MB4529.AUSP282.PROD.OUTLOOK.COM>
+Created at: Thu, Feb 12, 2026 at 11:49 AM (Delivered after 7 seconds)","Hi Jessica,
+
+I hope you’re doing well.
+
+I just wanted to follow up on the previous email. When you have a moment, could you please share a screenshot of the issue you’re facing? That will help us investigate this more effectively from our end.
+
+Looking forward to your response."
+19c6de403dd0114a,Hiver support | siteimpact.com | Migration from Outlook to Gmail,siteimpact.com,Trial & Account,Trial & Account; Shared Inbox & Email,6,"Hello Suhas,
+
+Angeles would prefer to go with Hiver for Gmail (extension-based). Our
+accounting department did request to change the Accounting mailbox from a
+Google group to a standard mailbox. I'll setup a call tomorrow once the
+change has been made.","Hi Angeles,
+
+Thank you for your time on the call earlier today.
+
+As discussed, I’ve transferred the license from OMNI to Hiver for Gmail. The OMNI account is scheduled for deletion on March 6th.
+
+Please let me know if you need help with anything else."
+19c8b0719bbd2133,Hiver follow-up | vporton.name (Automation),vporton.name,Automation & Rules,Automation & Rules; Shared Inbox & Email,6,"Hi,
+
+In Automation ""Send a reply email"" I can enter a hyperlink, but in the
+notification email it's displayed without a hyperlink. Hyperlinks should
+work.
+
+Also I can't put a variable into a hyperlink, this should also be
+implemented.","Hi Victor,
+
+Hope my message finds you well. I am following up on my previous email to check if you got the opportunity to review it.
+
+In case you have any further questions, please do not hesitate to let us know. We will be happy to assist you in any way we can.
+
+Looking forward to hearing from you."
+19c6853d04d1a3de,Hiver support | ledsupply.com | Aircall integration,ledsupply.com,Integrations,Integrations; Reports & Analytics,6,"1.
+
+Log out of Aircall completely. *Done*
+2.
+
+Clear your browser cookies and cache (ALL TIME) *Done*
+3.
+
+Open Aircall directly (outside of Hiver) and sign in. *Done*
+4.
+
+Check whether you see any banner related to Workspace migration or if
+“Aircall Workspace” is visible in the top navigation. *No and No*
+5.
+
+In the Aircall Dashboard, navigate to Settings → Integrations and check
+whether Aircall Workspace is enabled. If you see an option to disable
+Legacy CTI, please confirm its current status.*This is what I see. No
+option to disable Legacy CTI*
+
+[image: image.png]
+
+1.
+
+Once confirmed, return to Hiver and check if the prompt still appears in
+the Aircall Inbox.
+
+[image: image.png]
+[image: image.png][image: image.png][image: image.png]
+
+Nothing has changed.
+
+Respectfully,
+
+Scott Cameron
+
+Technical Support & Sales | LEDSupply
+
+📞 (802) 728-6031
+🌐 LEDsupply.com
+📚 Resource Center – Tips & Projects
+
+✉️ Smarter lighting starts in your inbox.","Hi Scott,
+
+Thanks for your patience.
+
+I wanted to let you know that the updated interface has now been fully rolled out on our end. The prompt you were seeing earlier was tied to the transition to Aircall’s new dialer, and this has now been aligned with the updated experience in Hiver.
+
+At this point, the issue should be resolved. Please test it once more and let us know if everything is working as expected.
+
+If you notice anything off while testing, I’ll be happy to jump in right away.
+
+Thanks again for bearing with us."
+19c7d32623bd007f,Hiver Support | sparkwise.ca | Re: 500 Internal Server Error During API Setup,sparkwise.ca,Shared Inbox & Email,Shared Inbox & Email; Integrations,6,"Hi Daniel,
+
+I was finally able to make the API call. I hadn’t configured the
+authorization correctly.
+
+I was wondering if all your API documentation is available online.
+
+I’d like to retrieve all conversations within an inbox that have a specific
+tag.
+
+Right now, I’m using this request:
+https://api2.hiverhq.com/v1/inboxes/254194/conversations
+
+Is it possible to add a filter such as tag_id = 738518?
+
+What I’m trying to achieve is to count the number of conversations with a
+specific tag within an inbox so I can track trends over time. I would also
+like to segment the results by assignee.
+
+Additionally, is it possible to increase the limit? I believe it’s
+currently set to 10. Can it be increased to 500 records?
+
+Finally, is it possible to retrieve information about when a tag was added
+or removed, or when the status of a conversation was changed to closed?
+
+Thanks for your help, it’s much appreciated.
+
+Vincent Renaud
+
+Analyste d'affaires | Groupe Sparkwise
+514-360-1618
+v.renaud@sparkwise.","Hi Vincent,
+
+Sorry for the delay. Here's what my engineering team has shared:
+
+“I’d like to retrieve all conversations within an inbox that have a specific tag/assignee.”
+We do not expose filtered data at the moment. However, I’m happy to raise this as a feature request with our product team for consideration.
+
+As a workaround, my engineering team suggests using this API. The JSON response includes tag data, and you can filter conversations based on tags from your end. I understand this isn’t an ideal solution, but it is the available workaround for now.
+
+“Additionally, is it possible to increase the limit? I believe it’s currently set to 10. Can it be increased to 500 records?”
+The current limit is 10. The recommended workaround is to use pagination to loop through the requests.
+
+“Finally, is it possible to retrieve information about when a tag was added or removed, or when the status of a conversation was changed to closed?”
+
+This is not supported at the moment. I’ve raised a feature"
+19bbce7a293ac8e6,Hiver Support | Thefreewebsiteguys.com | Email sync issue,thefreewebsiteguys.com,Integrations,Integrations; Permissions & Users,6,"Hi guys,
+
+Thanks a lot. We logged into Hiver again.
+
+How long do you estimate this process will take?","Hello Sven,
+
+Hope you’re having a wonderful Friday.
+
+I wanted to share an update regarding the historical email sync for the team@ account.
+
+Our engineering team has re-initiated the email sync. At the moment, approximately 769,000 emails are pending to be synced. Due to Gmail’s API limits, the system can process about 10,000 older emails per day, which means the estimated timeline for completion is roughly 80 days.
+
+I completely understand that this is a long duration, and I truly appreciate your patience while this runs in the background. To ensure the sync continues smoothly without any interruptions, please make sure the team@ account remains logged into Hiver throughout this period.
+
+If you have any questions, I would be happy to help further.
+
+Appreciate your understanding throughout the process and I’ll keep you posted on any further updates."
+19c790e0da0f4f2b,Transcript for Chat #529,askoneguide.com,Automation & Rules,Automation & Rules; Billing & Renewal,6,Which plan do I need for this automation?,"Hi Kate,
+
+Good question 🙂
+
+Yes, you can trigger automations based on tags in Hiver. For example, you can set a rule so that when a specific tag is added to a conversation, a follow-up action (like assigning, sending an auto-reply, or time-based follow-up) can run based on that condition.
+
+If you share what workflow you’re trying to set up, I can suggest the best way to configure it, or we can jump on a quick call and set it up together."
+19d25e6e71a69961,Hiver Support | Candidatepathways.com | Chatbot Flow,candidatepathways.com,Reports & Analytics,Reports & Analytics; Bug / Issue,5,"Hi,
+I apologize. They are attached below.","Hi Zach,
+
+Our engineering team is currently reviewing the details, and to help us move this forward more efficiently, we’d like to get on a quick call with you to go over the findings and next steps.
+
+You can use the link to schedule a time that works best for you: Click here to schedule a call
+
+Looking forward to speaking with you."
+19d44b563b93b19a,Hiver Support | Recogmedia.net | Security Issue,grexit.com,Permissions & Users,Permissions & Users; Bug / Issue,5,"Hi Akshay,
+Can you please let us know which unknown entity gained access ? Do we have
+the email id?
+
+Thaks
+Kumar
+
+</F9jH3xI2YlWitclRlAP6K1W-beuiI5jd2c1riOfwLvlT1P785CTppvVWxroy6vqV6cyBM-wV6b8LM74e0cSJWYMpNnGwczHQ5xuseYrh6Oc./mark_sent/1>
+</F9jH3xI2YlWitclRlAP6K1W-beuiI5jd2c1riOfwLvlT1P785CTppvVWxroy6vqV6cyBM-wV6b8LM74e0cSJWYMpNnGwczHQ5xuseYrh6Oc./mark_sent/0>
+How
+satisfied are you with our service?
+
+ᠨ","Thank you for confirming this and for sharing the update with us.
+
+We will go ahead and notify the customer with this information."
+19d2ed562f511f1b,Hiver follow-up | tensormesh.ai (Jira Automation),,Integrations,Integrations; Bug / Issue,5,,"Hi Huy,
+
+I just wanted to reach out one last time regarding the Jira integration setup.
+
+Since we haven’t heard back, I’ll go ahead and close this conversation for now. If you’re still facing any issues or need further assistance, please feel free to reply to this email anytime—we’ll be happy to pick this up right where we left off.
+
+Thank you for your time, and we’re always here to help."
+19d00a6e0b4b23ea,Hiver chat followup | Vitalleaf (Shopify connector),grexit.com,Integrations,Integrations; Bug / Issue,5,"Hi Saki,
+
+Thank you so much for your time and for booking a call with us—we truly appreciate it.
+
+Apologies for the inconvenience, but we forgot to mention that today is a company-wide holiday in India due to Ugadi. As a result, our engineering team is unavailable today.
+
+Could you please reschedule the call for tomorrow or any day starting Monday, whichever works best for you?
+
+Thank you for your understanding, and we look forward to speaking with you soon.","Hi Saki,
+
+I wanted to reach out one last time regarding this issue. We’re keen to help get the Shopify integration working correctly for you, and a quick call would allow us to walk through the authentication flow together and resolve this efficiently.
+
+If you’re still facing the issue, please feel free to book a time using the link below—happy to coordinate at your convenience:
+Schedule a call
+
+If things are already working as expected on your end, just let me know and I’ll go ahead and close this from our side.
+
+Thanks again for your time, and we’re here whenever you need us."
+19d2caf7bdc88703,Hiver Support | ocroot.com | Closed emails visible under inbox,ocroot.com,Automation & Rules,Automation & Rules; Trial & Account,5,Thank you. Here is another <27c7497f8c4ec6bf2b69276300134326@ocroot.com>,"Hi Dr. Alex,
+
+I’ve reviewed the threads and logs in detail, and at this point, I’m not seeing any active issues on your account. Everything appears to be functioning as expected currently.
+
+Regarding the behavior you noticed earlier with emails remaining in your inbox after reassignment/unassignment—this may have been due to a temporary mismatch. These are typically auto-corrected by the system. In fact, whenever you open a view in Hiver, any such inconsistencies are automatically reconciled within a few minutes in the background.
+
+Thanks again for your patience and for working through this with us."
+19d02784c2d010ce,Hiver Support | edmonton.ca | Closed Email reopening,edmonton.ca,Bug / Issue,Bug / Issue; Integrations,5,"Hi there,
+
+When should I be expecting the fix to take place, as it isn't currently
+active if you're saying my emails should be where they're supposed to be.
+For example, in my ""unassigned"" view, I still have this email appearing:
+(Message ID: CACz_6Vp1=
+Ko3OVw1YeLOih4FXfB9NKWq53UuqDqiYTdHdWTutQ@mail.gmail.com) when it is
+clearly assigned to someone else, closed, and has been dealt with. There
+are several messages in my ""unassigned"" view that are just like this one.
+
+I'm pretty disappointed about the speed at which this is being resolved, or
+that it's even an issue in the first place. I've been championing Hiver to
+my team for the last two years despite the naysayers, but so far this has
+taken far too long to resolve something that is affecting my day-to-day
+work so intrusively. I have spoken to other co-workers who had this issue
+occur, and they told me the same thing, that it takes absurdly long to fix
+this issue that is clearly a known issue if it's been seen and fixed before.
+
+Pleas","Hi Mat,
+
+I wanted to follow up and let you know that this issue has now been fixed.
+
+Emails should now reflect correctly in the Unassigned view based on their current status.
+I understand the impact this had on your day-to-day workflow, and I appreciate your patience while we worked through this.
+
+If you notice anything that doesn’t look right, please don’t hesitate to reach out and I’ll be happy to take a closer look."
+19d1027e1fe60b99,Hiver follow-up | tensormesh.ai (Jira API),tensormesh.ai,Integrations,Integrations; Automation & Rules,5,"Hi Team,
+
+I found the root cause came from you API Authentication method that I
+selected the ""Jira App Authenticated.""
+
+Happy to discuss.","Hi Huy,
+
+I wanted to share a quick update on this.
+
+It looks like the issue was caused by insufficient permissions/scopes on the Jira authentication setup. Because of this, our API requests were returning 401 (unauthorized) errors, even after retries, which prevented the automation from triggering successfully.
+
+This now appears to be resolved. The last three automation runs have completed successfully, and Jira tickets are being created as expected from the Shared Inbox.
+
+At this point, everything seems to be working as intended. That said, please keep an eye on it from your end and let me know if you notice anything unusual or if the issue reoccurs—I’ll be happy to take a closer look."
+19d0ff0a02dc93d2,Hiver follow-up | tensormesh.ai (Jira Error),tensormesh.ai,Bug / Issue,Bug / Issue; Integrations,5,"Hi Team,
+
+Pls help me review it.","Hi Huy,
+
+This is not a issue but a setting that needs to be applied. Please refer to the steps below:
+
+It looks like the Jira Card visibility in your Hiver settings is currently set to No Shared Inbox. Because of this, the Jira cards are not appearing in the Hiver Activity Panel.
+
+You’ll need to update this setting as shown in the screenshot below to ensure the cards are visible.
+
+Once this change is applied, the issue should be resolved.
+
+Please let me know if you face any issues."
+19d0b2148b57d1f7,"Transition to tiered, Omni Pro Annual",grexit.com,Billing & Renewal,Billing & Renewal; Permissions & Users,5,"Hi Support Team,
+
+Please look into the plan change request of Omni customer.","Update - The plan changes has been made. Closing this request.
+
+https://app.clickup.com/t/86d2cen4q"
+19cce60de2772eec,Hiver Support | Trinitycb.com | Knowledge Base Issue,,Reports & Analytics,Reports & Analytics; Bug / Issue,5,,"Hi Daniel,
+
+I wanted to reach out one last time regarding the Knowledge Base setup. I haven’t heard back from you on the previous steps shared.
+
+If you’re still facing any issues, please feel free to reply with the details or any screenshots, and I’ll be happy to assist further. If needed, we can also arrange a quick call to help get this resolved."
+19cca0e87d198572,Hiver Support | Northwrd.com | Hiver Live Chat Issue,,Bug / Issue,Bug / Issue; Integrations,5,,"Hi there,
+
+I wanted to check in one last time regarding the updates we shared earlier.
+
+Could you please confirm if things are now working as expected on your end—specifically with the chat history persistence after refresh and the customer details populating correctly?
+
+If everything looks good, we’ll go ahead and close this on our side. However, if you’re still facing any issues or have questions, feel free to reply here and I’ll be happy to assist further.
+
+Looking forward to your confirmation."
+19cd94542e0c99b5,Hiver support | dprooterinc.com | Shared inbox email sync issue,dprooterinc.com,Permissions & Users,Permissions & Users; Trial & Account,5,"This is a screenshot of some accounts enabled with ""Send As"" permissions. (see toward bottom)
+[image]
+
+This is a screenshot of some accounts enabled with ""Full Access"" permissions. (see toward bottom)
+[image]
+
+And lastly, this is a screenshot of the only account with ""Send on behalf"" permissions.
+[image]","Hi Joel,
+
+Thank you for your patience while we reviewed this with our engineering team.
+
+I’m happy to share that our team has released an update that addresses the syncing issue affecting emails sent to admin@dprooterinc.com.
+
+If you still notice any emails not syncing after refreshing, please share the Message-ID of one of the affected emails, and I’ll be happy to review it further for you.
+
+Thank you again for your cooperation while we worked on this."
+19c68bd9b5250f06,Hiver support | billboardsetcinc.com | Hiver AI issue,billboardsetcinc.com,Integrations,Integrations; Bug / Issue,5,"Hiver AI worked for half the day today. And it stopped working and went
+back to continuiously syncing again. Just letting you know.
+
+[image: photo]
+
+Rebecca
+Owner, Billboards Etc.
+
+580-326-1660 | rebecca@billboardsetcinc.com
+
+billboardprints.com
+
+[image: linkedin]
+
+[image: facebook]
+
+[image: instagram]
+
+[image: Leave Feedback App]
+
+Share the Love: Review us to help the team score cool perks and bragging
+rights!
+
+[image: __tpx__]","Hi Rebecca,
+
+Thank you for your patience while we worked on this.
+
+Our engineering team has now released an update that addresses the issue which was causing the AI Knowledge Base to remain in a continuous “Syncing in progress” state.
+
+Could you please refresh your webpage and check the AI Knowledge Base again? The latest changes should resolve the behavior you were experiencing.
+
+If the syncing status still appears after refreshing, please let me know and I’ll be happy to look into it further for you."
+19cbd7009b2df92d,Hiver follow-up | winkreports.com (Email sync),winkreports.com,Shared Inbox & Email,Shared Inbox & Email; Integrations,5,"Hi,
+
+Yes, both of the first emails for Aspen Pumps and Lancaster are showing in
+Hiver. However, the issue is that their replies are not reflecting in the
+Hiver thread.
+
+If you check the Hiver conversation for those two, it actually looks like
+I’m talking to myself, since the client replies are only visible in our
+other CRM and not syncing back to Hiver.
+
+This has been happening quite frequently, so I often have to double-check
+the other CRM just to confirm whether there has been a reply, which
+unfortunately creates double work on our side.
+
+The examples I shared are only based on my own experience. I’ll try to
+compile some examples from my coworkers as well, although I’m not sure how
+many we’ll be able to gather since we’ve been quite busy, and it can take a
+lot of time to backtrack older conversations—especially since some of those
+threads are already closed.
+
+Could you please provide a timeline on when we might expect an update or
+resolution on this? It would really help us plan our ","Hi Jessica,
+
+Thank you for your patience while we worked on this case.
+
+After reviewing the logs for the conversations you shared, we found that the replies are reaching the mailbox successfully, but some of them are not syncing into Hiver because of how they are categorized in the source mailbox.
+Here’s what we observed from the investigation:
+Conversation (Message-ID: <MN2PR18MB3495EE20511FB1B4B3B7C9F7A565A@MN2PR18MB3495.namprd18.prod.outlook.com>)
+Hiver synced 5 out of the 6 messages in this thread. One message was skipped because it was categorized under Personal, which falls outside the folders Hiver syncs from (Inbox and Sent).
+Conversation (Message-ID: <GVXP192MB170909C6F4E6436D797D6F64BA7EA@GVXP192MB1709.EURP192.PROD.OUTLOOK.COM>)
+This conversation did not sync completely because none of the messages were present in the Inbox category in the mailbox, which prevented Hiver from picking them up.
+Conversation (Message-ID: <SY0P300MB0328328E00D337214C1BE8299D77A@SY0P300MB0328.AUSP3"
+19cbecd5457a46ae,Hiver Support | acousticalfulfillment.com | Alias Setup,acousticalfulfillment.com,Permissions & Users,Permissions & Users; Shared Inbox & Email,5,"Hi Abraham,
+
+Thank you for looking into this. Before we schedule another call, I want to
+make sure we're clear on the issue so we can use the time efficiently.
+
+Here's a summary of our setup and what changed:
+
+• We have two shared inboxes: AF and Team
+• af@ is an alias; team@ is a real email address
+• Expected behavior: emails sent to af@ should only appear in the AF inbox
+— not in Team
+• Everything worked correctly until we removed team@ as a paid user and
+added claudia@ in its place
+• After that change, emails sent to af@ began appearing in both inboxes
+• We added Claudia solely for access to the external knowledge base. We
+were told this change would not affect shared inbox behavior.
+
+My questions — which I'd like answered before or during the call:
+
+1. Can Claudia login and access the external knowledge base using team@? We
+were not able to make this happen yesterday.
+2. If not, does resolving this require have both team and claudia be paid
+users, and upgrading to the 6–10 user tie","Hi Kate,
+
+Thanks for sharing the Message-ID and for scheduling the call.
+
+We’ll review this on our end using the details you’ve provided and will connect with you at 4 PM EST as scheduled.
+
+If we need anything further in the meantime, I’ll be sure to let you know."
+19ca057fa36d6bbc,Hiver follow-up | willowtreeapps.com (Email sync),telusdigital.com,Shared Inbox & Email,Shared Inbox & Email; Integrations,5,"Thank you for the help, Shrinivas!","Hi Greg,
+
+I wanted to follow up on this case.
+
+While reviewing the configuration on our end, I noticed that the Shared Inbox for dq_support@willowtreeapps.com has been deleted from the account. Because of this, new emails will no longer sync into Hiver for that mailbox.
+
+Could you please let us know if the deletion was intentional and share the reason for removing the Shared Inbox? This will help us better understand the situation and determine if there’s anything we can assist with.
+
+If you’d like to continue managing emails from this address in Hiver, we can also help you add the Shared Inbox back.
+
+Looking forward to your update."
+19c8c8ab3ef69bbc,Hiver Support | udemy.com | Old emails reopening,udemy.com,Shared Inbox & Email,Shared Inbox & Email; Import & Migration,5,"Good Morning
+
+I regard to your questions
+
+1. We have not been performing any email migration
+2. We do not use any other third party apps with Gmail
+
+I hope that helps","Hi Jerry,
+
+We’ve completed our investigation and wanted to share what we found.
+
+What caused this
+An older email thread was part of a Gmail conversation that contained messages from more than one discussion. When our system detected this, it automatically split the conversation to correct the grouping.
+During this split, the remaining message in the original thread appeared to be a follow-up email. As a result, the system interpreted it as active and moved the thread from Closed back to Open, even though there was no new email activity or manual action from your team.
+
+What this means
+No action was taken by your users.
+No email migration or third-party app triggered this.
+This was an edge case related to how Gmail groups messages into a single conversation.
+
+Next steps
+We’re planning an improvement so that, in cases like this, a conversation will not reopen if the last activity is older than a defined period. This enhancement will be part of a future update.
+
+If you have any questions,"
+19c7646bcc8dd95d,Hiver Support | baningo.com | Knowledge Base Contact Form,baningo.com,Bug / Issue,Bug / Issue; Custom Domain & Setup,5,"Dear Harsha,
+
+thank you for your email and for the fix, I can confirm that the contact
+form works again.
+
+However, I've noticed another thing: in this article (
+https://support.baningo.com/settings/configuring-your-custom-domain-for-whitelabel-usage)
+we are using this red box at the top. Since the layout changes are in
+place, the box now becomes horizontally scrollable instead of line breaks.
+I can't imagine that this is the expected behaviour?
+
+[image: image.png]
+
+Can you please check this as well?","Hi Martin,
+
+Hope my message finds you well. I am following up on my previous email to check if you got the opportunity to review it.
+
+In case you have any further questions, please do not hesitate to let us know. We will be happy to assist you in any way we can.
+
+Looking forward to hearing from you."
+19c6d89da103814e,Hiver Support | Fabble.com | Customer portal text formatting,fabble.com,Bug / Issue,Bug / Issue,5,"Hi,
+
+Is there any update on this?","Hi Benny,
+
+We have released an update that should resolve the issue you were experience with Customer Portal text formatting. Please refresh your webpage for the changes to take effect."
+19c675ad624197d0,Hiver chat followup | Thebigpic (Email sync),thebigpic.co.nz,Integrations,Integrations; Trial & Account,5,"Hi Basit,
+
+Thanks for coming back to me on this, I appreciate you looking into it for
+me. I'm hoping you might have an idea of where this email in particular
+might have gone wrong.
+
+We have filters set up in all of our inboxes that are designed to send a
+copy of all emails (excluding internal ones from @thebigpic email
+addresses) to our main inbox wellington@/contact@. We've been using these
+for years, and I'm not aware of any issues like this occurring before now.
+
+I've popped a screenshot below of the filter that is set up for Dannii's
+email. Is there anything within this that you think could be causing an
+issue?
+
+[image: image (14).png]
+[image: image (13).png]
+
+For reference, here's the email ID for an email that was sent to Dannii,
+but correctly made it through the contact@thebigpic.co.nz email and Hiver
+inbox
+
+<
+SY0P300MB080433A9122843462FC5A77AAB60A@SY0P300MB0804.AUSP300.PROD.OUTLOOK.COM","Hi Sarah,
+
+Hope my message finds you well. I am following up on my previous email to check if you got the opportunity to review it.
+In case you have any further questions, please do not hesitate to let us know. We will be happy to assist you in any way we can.
+
+Looking forward to hearing from you."
+19db6106d0a1445e,Hiver Support | State.co.us | Setup Issue,state.co.us,Bug / Issue,Bug / Issue; Reports & Analytics,4,"Thank you for contacting the HCPF HCBS Questions Inbox.
+
+*Please Note - Due to the state budget deficit and Sustainability Actions
+impacting HCPF and OCL, the volume of emails has increased significantly to
+this inbox. As a result, our ability to respond to emails in a timely
+manner has been greatly impacted.* We apologize for this inconvenience and
+want to ensure that we help our stakeholders to get the support they need
+as promptly as possible.
+
+To facilitate that goal, please read the following:
+
+-
+
+If the email you just sent was related to questions or comments about
+the proposed LTSS Sustainability Actions
+tied to the
+current state budget deficit, thank you for your email and please know that
+we have logged your comments and questions to our Stakeholder Comment
+form
+.
+Due to the volume of questions and comments we are receiving you will
+not receive a direct response. Instead you can stay informed through the
+following avenues:
+-
+
+Medicaid Sustainability and LTSS Website
+
+-
+
+Office","Hi there,
+
+Hope you are doing well.
+
+I wanted to follow up on my previous email to check if you had a chance to review it.
+
+If you're still facing issues with the setup, please feel free to initiate a chat or book some time using our calendar link—we’d be happy to help you further.
+
+Looking forward to your feedback."
+19db30e41ba0488d,Transcript for Chat #2951,aurora.co.nz,Automation & Rules,Automation & Rules,4,"Hi there,
+
+Sorry I received a client call during our chat and the chat doesn't seem to
+stay open like a pop up on screen.
+
+Confirming that I'm wanting to trigger an action when an email with an
+attachment has been received.","Hi Lovelyn,
+
+Thanks again for the detailed context, it really helps. We’ll take this up as a feature request with our product team, as I can see how useful this would be in your workflow.
+
+In the meantime, while there aren’t any foolproof workarounds to reliably detect attachments, you could consider setting up an automation rule that looks for keywords like “PFA” or “attached” in the email and triggers an auto-reply. It’s not perfect, but it can help acknowledge receipt and reduce some of those follow-up calls."
+19db1e90831554cd,Hiver Support | firstfrontier.ca | Custom Object Based Automations,grexit.com,Automation & Rules,Automation & Rules; Reports & Analytics,4,"Good morning anything further on this case?
+
+*Thomas Wecker *
+*VP of Operations*
+*First Frontier Logistics*
+*4000 Steeles Ave West Unit 12*
+*Woodbridge Ontario L4L 4V9*
+*Office: 1 (416) 840-3160 ext 263*
+*Direct: 1 (437) 690-1525*
+*thomasw@firstfrontier.ca <Thomasw@firstfrontier.ca> | **www.firstfrontier.ca
+*
+
+.","Hi Thomas,
+
+Thanks again for taking the time to get on the call earlier.
+
+I’ve escalated this to our engineering team with the details and message IDs we discussed, as the automation isn’t triggering as expected even after correcting the Custom Object setup.
+
+They’ll be investigating this further on their end, and I’ll keep you posted as soon as I have an update.
+
+Appreciate your patience in the meantime."
+19d8a8a8d2b7d970,Hiver | Request for Completion of Third-Party Security & Compliance Assessment,clear.in,Reports & Analytics,Reports & Analytics; Trial & Account,4,"As part of our organization’s annual Third-Party Risk Assessment, we are
+conducting a security and compliance assessment for all critical vendors
+and partners who have access to our systems, data, or production
+environments and you are subject to the assessment.
+
+What we need:
+
+-
+
+Fill out the attached Third-Party Risk Assessment Questionnaire —
+covering your *Hiver’s *security, privacy, business continuity, and data
+protection controls.
+-
+
+Provide supporting evidences for the responses, such as (where
+applicable):
+-
+
+Latest ISO/IEC 27001 certification (and Statement of Applicability)
+-
+
+SOC2 Type II / Type I report
+-
+
+Penetration Testing report / VAPT summary
+-
+
+Business Continuity & Disaster Recovery plan summary
+-
+
+Data Protection Policy or Privacy Policy
+-
+
+Any other relevant certifications or attestations (e.g., ISO27701,
+PCI-DSS, GDPR/DPDP readiness)
+
+Please upload or share these documents in reply to this email. Our
+internal Security
+and Compliance team will review the submitted","Hi Sneh,
+
+Please find the completed security questionnaire and the requested evidence
+attached to this email.
+
+You can also find our responses related to the Privacy Policy here:
+https://hiverhq.com/privacy
+
+Please let me know if you need anything further.
+[image: Logo]
+
+*Suhas Rao KTechnical Account Manager, Hiver**Love Hiver? Refer a friend
+.*
+www.hiverhq.com | help.hiverhq.com
+
+[image: https://cdn.hiverhq.com/chat-support/hiver-chat.html]"
+19d45322927fafb8,Hiver Support | Waferpro.com | Chat follow-up,waferpro.com,Reports & Analytics,Reports & Analytics; Bug / Issue,4,"Hello,
+
+*Elissa Mills*
+Account Manager, WaferPro
+Phone: 408-622-9129 ext.104
+Cell: 669-319-8964
+Fax: 408-622-9385
+Address: 1286 Alma Ct, San Jose, CA 95112
+Email: elissa@waferpro.com
+Web: www.waferpro.com","Hi Elissa,
+
+I’m happy to share that we’ve released an update which resolves the issue you reported.
+
+Please refresh your Gmail to ensure the latest changes are applied. You should now be able to @mention all relevant users when using Notes with the Shared Label.
+
+Thank you again for your patience while we worked on this."
+19d654f1c84006c0,Hiver Support | steelspan.com.au | chat bubble colour,steelspan.com.au,Reports & Analytics,Reports & Analytics; Bug / Issue,4,"Thanks Harsha,
+
+That's fixed on my end now.
+
+And what about the logo? The widget seems to be displaying a black chat
+bubble in the top left instead of our logo uploaded.","Hi Jordan,
+
+Regarding the logo on the chat widget, I understand what you’re seeing. This isn’t expected behavior, and the widget should ideally display the logo you’ve configured instead of the default black chat bubble.
+Could you please help me with a quick check on your end:
+
+Try clearing your browser cache or opening the widget in an incognito window to rule out any cached assets
+If possible, re-upload the logo once from the widget settings and save the changes
+
+In parallel, I’m also checking this with our engineering team to ensure there’s no underlying issue causing the logo not to render correctly."
+19d6a51900972d5c,Hiver Support | morethanink.com | Invoice Void request,morethanink.com,Billing & Renewal,Billing & Renewal,4,"Hi Somm,
+
+The invoice is cancelled.","Hi Aaron,
+
+You’re most welcome, happy we could get that sorted!
+
+If anything else comes up, you know where to find us.
+
+Have a great day ahead!"
+19d44644077cefd9,Moderator's spam report for help@grexit.com,grexit.com,Trial & Account,Trial & Account; Reports & Analytics,4,"This message is being sent to you because you are a moderator of the group help.
+
+The following suspicious messages were sent to your group, but are being held in your moderation queue because they are classified as likely spam messages.
+
+If you take no action, all the messages below will be discarded automatically as spam.
+
+However, if you see any messages that are not spam below, you may approve them individually by going to:
+
+https://groups.google.com/a/grexit.com/group/help/pendmsg
+
+Please do not mark this notification as spam; this is a service for group moderators. If you do not wish to receive these notifications in the future, you may change your preferences by going to:
+
+https://groups.google.com/a/grexit.com/group/help/manage_post
+
+------- 1 of 1 -------
+Subject: [ACTION REQUIRED] Twilio SendGrid Account Suspension Notice CASE/ID:Yb9rIoX1WP
+From: Twilio_Sendgrid <support@wseinfratech.com>
+Date: Mar 30 05:17PM
+
+Hello help@hiverhq.com,
+
+We're reaching out from Twilio Sendgrid r",
+19d401349f31844a,Temporary user,zwift.com,Billing & Renewal,Billing & Renewal; Permissions & Users,4,"Hi, I added laurence.turner@zwift.com to our users temporarily as he's on
+our IT team and wants to verify security. Can you please exclude the user
+from being billed? I should be able to remove him later this week.
+
+--
+Lauren Rodriguez
+*Manager, Global eCommerce Operations*
+* at Zwift, Inc.*","Hi Lauren,
+
+Thank you for reaching out.
+
+We have processed a refund of $670 which will reflect in your account in
+the next 3-5 working days.
+
+[image: Logo]
+
+*Saleena Ahmad*Client Relations, Hiver
+www.hiverhq.com | help.hiverhq.com"
+19d21060b9ddc406,Hiver follow-up | certn.co (Round Robin),,Automation & Rules,Automation & Rules; Shared Inbox & Email,4,,"Hi Bryn,
+
+I just wanted to gently follow up on my previous message regarding the Round Robin setup. Our engineering team is still available and ready to connect with you to get this configured correctly and ensure everything works as expected.
+
+If you haven’t had a chance yet, you can use the link below to pick a time that’s convenient for you:
+Click here to schedule a call with our engineering team
+We’ll take care of the setup during the session and make sure all your questions are addressed.
+
+If you’d prefer, feel free to share a couple of time slots that work for you, and I can arrange the call on our end as well.
+
+Looking forward to hearing from you."
+19d1fc5ee5801cf1,Hiver follow-up | cesiumtelecom.com,cesiumtelecom.com,Integrations,Integrations; Automation & Rules,4,"Hello,",FYI.
+19d26a8166b992e8,Hiver support | benefitscompliancesolutions.com | MFA Query,benefitscompliancesolutions.com,Permissions & Users,Permissions & Users; Trial & Account,4,"I'd like to understand a little more. Oauth tokens expire for multiple
+reasons - inactivity, suspicious activity, sometimes they're just set to
+expire on the back-end, forcing a token refresh. If MFA is on and enforced,
+a re-authentication would be required.
+
+Google is moving away from SMS-based MFA as of last year. I'm going to
+assume that SMS-based MFA is not an option for our use case. I believe
+that's a fair assumption.
+
+What exactly happens when that token expires? I'm talking about the token
+for our support email - not for the users who have a view into that support
+email via hiverr? Will their experience change? Will the emails they see in
+the hiverr inbox simply not be refreshed because the support email token
+has expired?
+
+If I'm not regularly logging into the support email directly, how will I
+know when that token expires? How will I be notified? How exactly would I
+get it refreshed?
+
+The concern here is that the support email gets logged out and we're
+unaware. 3 days later w","Hi Tyler,
+
+If Gmail revokes the OAuth token or it expires due to security reasons, the shared inbox will become unauthorized. In such cases, admins will see a red banner at the top of the Gmail page prompting them to reauthorize, while other members will see a red exclamation mark next to the shared inbox, as shown below.
+
+Admins can click the link in the banner to reauthorize access."
+19cb048b6bbc37bb,Hiver Support | Stollindustries.com | Sent email in draft,,Bug / Issue,Bug / Issue; Shared Inbox & Email,4,,"Hi Ivrie,
+
+I’m happy to share that the issue has now been resolved. The email that was previously stuck in the “sending” state has been cleared, and everything should be functioning as expected.
+
+Could you please refresh your mailbox and confirm that everything looks good on your end? If you notice anything unusual or run into a similar situation again, feel free to reach out and we’ll be happy to assist right away.
+
+We’re also continuing to monitor this on our end to better understand the root cause and prevent this from happening again.
+
+Appreciate your time and patience throughout this."
+19cfde31c07c250b,test,,Reports & Analytics,Reports & Analytics,4,,"Checking to replicate.
+
+[image: Logo]
+
+*Akshay Kumar Adheesh*
+Support Manager, Hiver
+
+*Love Hiver? Refer a friend.
+*
+www.hiverhq.com | help.hiverhq.com
+
+[image: https://cdn.hiverhq.com/chat-support/hiver-chat.html]"
+19cdf6097b7a4ed3,Hiver Support | Shopify integration issue,,Integrations,Integrations; Bug / Issue,4,,"Hi Saki,
+
+I’m following up on my colleague’s email regarding the steps to recreate the Shopify app and reconnect it with Hiver.
+
+Could you please let us know if you had a chance to try those steps? If you run into any issues, you can also book a call using this link and we’ll be happy to help you through it.
+
+Looking forward to your update."
+19cd13fbd4f343c2,Hiver follow-up | mhs.com.au (API Error),,Bug / Issue,Bug / Issue; Integrations,4,,"Hi Matthew,
+
+I wanted to follow up on my previous message regarding the 500 internal server error you're encountering with the API endpoints.
+
+To help our engineering team continue the investigation, we’ll need the details of one of the failed API requests, including:
+Request headers
+Request parameters / request body
+Timestamp of the request
+Full response received
+
+With this information, we’ll be able to trace the exact request in our backend logs and identify what may be causing the failure.
+
+Whenever you have a moment, please share these details and we’ll take it forward with our engineering team.
+
+Thank you for your time and cooperation."
+19ce707e99106b77,Hiver Follow up,feelgoodbicycles.ie,Billing & Renewal,Billing & Renewal; Trial & Account,4,"Good morning,
+
+Our Hiver account was due to be deactivated on 8 March. However, we’ve just
+been charged for another month.
+
+Please see the the below email thread and attached documents for reference.
+
+Could you arrange a refund for this charge and confirm that the account has
+now been deactivated and all recurring charges have been stopped, as agreed?","Hi George,
+
+Thank you for reaching out. I’m very sorry for the inconvenience caused.
+
+There was a billing error on our end, which has since been corrected. A
+refund of $168 has been initiated from our end and will reflect in your
+account in the next 2-3 working days. I’d like to assure you that your
+account now stands fully deactivated, and there will be no further payment
+attempts.
+
+Apologies once again for the trouble caused, and thank you for your
+understanding.
+
+[image: Logo]
+
+*Saleena Ahmad*Client Relations, Hiver
+www.hiverhq.com | help.hiverhq.com"
+19cbd9c5a436fea1,Hiver follow-up | kensingtonsourdough.ca (Shopify),kensingtonsourdough.ca,Integrations,Integrations; Reports & Analytics,4,"Sorry about that!
+
+Here they are","Hi Ben,
+
+Thank you for your patience while we reviewed the details with our engineering team.
+
+From the investigation so far, it appears that the authentication is failing because the Redirect URL from Hiver has not been added to the Shopify app configuration. When this URL is missing, Shopify blocks the OAuth process and returns a redirect URL host mismatch error.
+
+To resolve this, please follow these steps:
+Log in to your Shopify Developer Dashboard.
+Open the app you created for the Hiver integration.
+Navigate to the Redirect URL configuration section.
+Copy the Redirect URL shown in the Hiver Shopify integration setup page (in your Hiver admin panel).
+Paste this exact URL into the Redirect URL field in Shopify.
+Save the configuration and release a new version of the app if required.
+After that, return to Hiver and retry the authentication.
+
+Once the redirect URL is correctly configured, the OAuth flow should complete successfully.
+
+If you are still getting the same error please follo"
+19cbdfb8aeba04c4,Hiver Follow up | Edyngroup.com (Email send issue),edyngroup.com,Bug / Issue,Bug / Issue,4,"Hi Daniel,
+
+Thank you for coming back to us and confirming all is resolved and this issue will not occur moving forward.
+
+We appreciate your help and quick turnaround on this item.
+
+@Matilda Kruse<mailto:Matilda.Kruse@edyngroup.com> if you do have the issue again let me know and we can reopen the aspect with support if needed.","Hi Carolina,
+
+Thank you for your kind words — I’m glad we could get this resolved for you.
+
+Please feel free to reach out anytime if you notice anything unusual or need assistance with Hiver. We’re always here to help and will be happy to look into it right away.
+
+Appreciate your patience and cooperation while we worked on this."
+19c90391d3da055b,Hiver Support | Economist.com | Steps to convert Google Group to User Account,economist.com,Shared Inbox & Email,Shared Inbox & Email; Trial & Account,4,"Hello,
+
+I had pasted an alternative google meet in the meeting request as due tot
+he time it would be my colleagues in America joining instead of me - can I
+ask if the meeting went ahead? Thanks!","Hi Danny,
+
+Yes, we were able to join the call and successfully convert the mailbox to a Gmail-account–based Shared mailbox.
+
+Suhas Rao
+Support Advisor | Hiver Support"
+19caeabc9e22011b,Hiver follow-up | casumo.com (Pending),casumo.com,Automation & Rules,Automation & Rules,4,"Hi Shrinivas,
+
+Thank you for following up.
+
+Regarding the ""Pending"" status, it simply doesn't align with our current
+workflow. We prefer to categorize our emails as either ""Open"" or ""Closed""
+to keep our process streamlined.","Hi Victor,
+
+Thanks for letting us know – we understand how keeping things limited to just ""Open"" and ""Closed"" would better match your workflow. I've passed this feedback along to our product team."
+19afead170b75821,Labels at the top of opened emails,mayermalbin.com,Trial & Account,Trial & Account; Permissions & Users,4,"Hi I just wanted to revisit this and show that your competitor product
+figured out a way to hide the labels it seems and it would be very nice for
+you to do so. This is Keeping.
+
+[image: image.png]
+
+[image: image.png]","Hi Jason,
+
+Thank you for letting me know. That’s completely understandable 😊
+
+We totally respect your preference to wait for the stable, full release. Our team is actively refining the update to ensure it’s smooth and reliable before it’s rolled out to all accounts.
+
+If there’s anything else you’d like us to look into in the meantime, I’m here to help!"
+19c76e56f9750710,Hiver support | xeniahs.com | The OMNI mobile app keeps logging out.,,Mobile App,Mobile App; Bug / Issue,4,,"Hi Edlir,
+
+Good news — the latest update is now live on the Google Play Store.
+
+Please go ahead and update the Hiver mobile app to the latest version, and this should resolve the issue you were experiencing.
+
+Once you’ve had a chance to update and test it, do let me know if everything looks good on your end or if you notice anything unexpected. I’ll be happy to help further if needed."
+19c90bfa45ee322c,test aish,grexit.com,Uncategorized,Uncategorized,4,test,"Thanks,
+Aishwarya Uppal
+Support Advisor | Hiver Support"
+19bbdee628e5b886,Trouble with rightappealpac@cc.electioncfo.com email automation,electioncfo.com,Automation & Rules,Automation & Rules; Reports & Analytics,4,"Hi Harsha, please see below.
+
+<CAA=aOhZ8uSJCym3QKi1PMrReKWC1erCyVhTPek6jw04P8kfZmQ@mail.gmail.com>
+
+Emily","Hi Emily,
+
+We reviewed the automation you recently modified and noticed that it’s currently using an OR operator instead of AND. Because of this, the condition continues to evaluate as true, which is why the automation keeps assigning the email to Pete.
+
+To clearly highlight the difference, I’ve shared:
+A screenshot of the automation in its current state:
+
+A screenshot of the recommended setup for comparison:
+
+Once you update the condition to use AND, the automation should behave exactly as you intended."
+19b4713c7ef57168,Hiver Support | memcyco.com | Restore deleted SM,memcyco.com,Shared Inbox & Email,Shared Inbox & Email; Import & Migration,4,"Hi Daniel and team,
+
+Is there any update regarding the SOC and CTI mailboxes?
+
+*Best,Tzoor Cohen *Cyber Threat Intelligence Manager
+
+*E:* tzoor@memcyco.com | www.memcyco.com
+
+ᐧ","Hi Tzoor,
+
+Thank you for your email.
+
+As per our records, the email import into the ""Memcyco CTI"" shared inbox has now been successfully completed. If you and your team no longer need the ""Memcyco SOC"" shared inbox and would like to remove it from Hiver, you can do so as an admin by navigating to: Hiver Settings → Admin Panel → Shared Inboxes, and clicking the Delete button next to the ""Memcyco SOC"" inbox.
+
+Should you need any assistance with this or have any other questions, please feel free to reach out — we’re here to help 24/7."
+19dac7ea5df0f4d9,Hiver Support | Bluecargo.io | Automation Issue,,Automation & Rules,Automation & Rules; Shared Inbox & Email,3,,"Hi Monica and Raul,
+
+Hope you’re both doing well.
+
+I wanted to follow up on my previous note to check if you had a chance to review it. Please feel free to let me know if you have any questions—I’d be happy to help further.
+
+Looking forward to your feedback."
+19db1d7d6a7fbd2c,Hiver Support | Zampindustries.com | Chat follow up,,Trial & Account,Trial & Account; Bug / Issue,3,,"Hi Rachel,
+
+Thanks for re-initiating the chat with us.
+
+Since this step didn’t resolve the issue, it would be best to get on a quick screen-sharing call so we can troubleshoot this with you in real time. You can use our calendar link to share your availability.
+
+That said, based on the screenshot you shared, I believe I understand where the issue might be coming from.
+Currently, we have two products:
+Hiver in Gmail
+Hiver Omni
+
+From what I can see in your screenshot, your trial account has already been created on our Hiver Omni platform, which is accessed via Hiver’s web interface. You can use this link to log in directly and continue using your trial.
+
+At the same time, it looks like you’ve installed the Hiver browser extension and are trying to access Hiver within Gmail. This setup is specific to Hiver for Gmail, and since your trial isn’t created on that platform, you’re seeing the error message.
+
+Here’s a quick distinction:
+Hiver in Gmail:
+Requires the Hiver extension to be installe"
+19d8d38cecd481a0,Hiver Support | darwin-microfluidics.com | Old Email Sync,,Shared Inbox & Email,Shared Inbox & Email; Integrations,3,,"Hi Vincent,
+
+We’re currently looking into syncing the older emails for Julie across the Support and Contact Shared Inboxes.
+
+We’ll keep you updated as this progresses."
+19d8824742d1a6a1,Hiver Support |  midwestdetroit.com | Trial to paid plan.,midwestdetroit.com,Trial & Account,Trial & Account; Billing & Renewal,3,"-
+
+The other account has *5 shared mailboxes (Billing, Legal, Operations,
+Section 8, Tenant Relations)* and *1 user*","Thank you for the confirmation, Mitchell.
+
+We've moved the account to the paid plan now.
+
+Have an nice day ahead!"
+19bd96454ae120f5,Support Request - Ghost Emails in Shared Inboxes,totalmeteringservices.com.au,Trial & Account,Trial & Account; Shared Inbox & Email,3,"Good Afternoon,
+
+Could I please kindly request if there has been any update on the
+resolution for the issue below? It's been quite some time since our last
+correspondence regarding this and we are getting concerned that this may
+have fallen to the wayside.
+
+*Kind regards,*
+
+*Keiran Deverell*
+
+Works Scheduling Coordinator
+
+TOTAL METERING SERVICES
+
+11 Millennium Circuit, Helensvale QLD 4212
+
+Phone: 1300 TMS 123 (1300 867 123)
+
+Email: keiran.deverell@totalmeteringservices.com.au
+
+PLEASE CONSIDER OUR ENVIRONMENT BEFORE PRINTING THIS EMAIL.","Hi Keiran,
+
+Thank you for your continued patience while we’ve been reviewing this.
+
+At the moment, we don’t have a confirmed timeline on when this will be picked up for further work. I want to be transparent that the mismatch in counts you’re seeing within Views is an expected side effect of the privacy solution currently enabled on your account.
+
+This behavior is tied to how private replies are handled, and while we understand it can be confusing from a visibility standpoint, it does not impact email delivery or workflows in any way.
+
+I appreciate your understanding. Please rest assured that if there are any changes or if this gets prioritized, I will proactively keep you informed."
+19d4eb0b1310a6c0,Hiver follow-up | opendialog.ai (User removal),,Permissions & Users,Permissions & Users; Trial & Account,3,,"Hi Adam,
+
+To help us move forward with removing your access, please reply to this email and include one of the Admins in cc. This will allow us to get this processed smoothly."
+19c9f6925b3fdc3d,Hiver follow-up | cirruspayroll.com (Automation),,Automation & Rules,Automation & Rules; Shared Inbox & Email,3,,"Hi Desiree,
+
+Forwarding the email from our Support team on how to automate the process
+of moving emails without losing important content."
+19d2a9bc6e7f203f,Hiver follow-up | diamondere.com (Pending),,Bug / Issue,Bug / Issue; Import & Migration,3,,"Hi Deepa,
+
+I wanted to share a quick update regarding the email count discrepancy you’ve been noticing across the ‘Pending’ and ‘Closed’ folders.
+
+After reviewing this further with our product team, we’ve identified that addressing this behavior would require a change in how counts are currently handled. This has now been taken up as a feature enhancement request, and our engineering team has already started working on it.
+
+At this point, we’re targeting to have this improvement rolled out by the end of April 2026.
+I understand this is an important aspect of your workflow, and we truly appreciate your patience while we work on making this better. I’ll make sure to keep you posted if there are any updates or changes to the timeline."
+19d2a830e5fac9ac,Hiver follow-up | tern.eu (AI Sentiment),tern.eu,Reports & Analytics,Reports & Analytics,3,"Hallo,
+
+vielen Dank für deine E-Mail.
+Aktuell erreichen uns sehr viele Anfragen – daher kann es leider etwas länger dauern, bis wir antworten können.
+
+Bitte hab etwas Geduld – wir lesen jede Nachricht sorgfältig und melden uns so schnell wie möglich bei dir.
+
+Vielen Dank für dein Verständnis und liebe Grüße
+Dein Tern ZE Team
+
+-------------------------------------------------------------------------------------------------
+Hello,
+
+Thank you for your email.
+We’re currently receiving a high volume of inquiries, so our response may take a little longer than usual.
+
+Please bear with us – we read every message carefully and will get back to you as soon as possible.
+
+Thank you for your patience and understanding.","Hi Hanna,
+
+I wanted to share a quick update that our team is still reviewing this in detail. We’d like a bit more time to ensure we cover all aspects thoroughly and provide you with a clear resolution.
+
+We should have a more updates for you by April 15th 2026, and I’ll make sure to follow up with the next steps by then.
+
+Appreciate your understanding and patience in the meantime."
+19d2ff4e84098bc6,Hiver Support | Epicgames.com | Emails in Inbox Issue,epicgames.com,Import & Migration,Import & Migration; Permissions & Users,3,"Thank you, I will test out some of these options over the next few weeks.
+
+Feel free to close this request and I will reach back out if I have
+further questions.
+
+Coral Cass
+Treasury Manager | Epic Games
+(630) 639 -1116","You are most welcome Coral! :) and sure, we are always a message away.
+
+Wishing you a lovely day ahead."
+19d2fa1bb44db949,Hiver follow-up | weknowtx.com,weknowtx.com,Mobile App,Mobile App,3,"Is there a way to archive them? I really don't want thousands and thousands
+of emails in my inbox.","Hi Amy,
+
+Thanks for your message! While archiving emails directly from the personal Gmail inbox isn’t currently supported within Hiver, marking emails as read won’t remove them from the Gmail Inbox view.
+
+However, if the emails are archived via the Gmail mobile app or through the Hiver web extension, they will no longer appear in the Gmail Inbox section within the Hiver Gmail mobile app.
+
+I understand how useful a more direct archiving option would be, and I’ve shared your suggestion with our team for consideration."
+19d2c131faeb32d2,Hiver Support | Glfsi.com | Issue with Shared Inbox,glfsi.com,Bug / Issue,Bug / Issue; Shared Inbox & Email,3,"Hi Aishwarya,
+
+My issue resolved itself on it's own.","Thank you for writing back and for sharing that with us, Meg! :)
+
+If you notice any other anomalies, we are always a message away and happy to help.
+
+Wishing you a lovely day ahead."
+19d2af496226e069,Update to Tiered model,,Billing & Renewal,Billing & Renewal; Permissions & Users,3,,"Hi Raghav,
+
+This is done."
+19d2650599e30aa0,[External Sender] Mailbox Email Change,capitalone.com,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,3,"Hey Akshay,
+
+Thank you for the help with this. I was able to get the team logged in and
+they confirmed things are working.","You’re most welcome! 😊 I’m glad to hear everything is up and running smoothly.
+
+Have a great rest of your day!"
+19d22a5a47eb872f,Hiver - Quick follow-up on your shared inbox setup | moneyshotfinance.com.au,moneyshotfinance.com.au,Shared Inbox & Email,Shared Inbox & Email; Bug / Issue,3,"Hi Harsha
+
+It won't work when sending from any of the following addresses.
+[image: image.png]
+
+Regards","Hi Harley,
+
+Since these email addresses are configured on the Gmail side (“Send mail as”), I’d recommend reconfiguring them and testing again.
+
+To keep things simple, could you please start by reconfiguring just one of the addresses and try sending an email from it? This will help confirm if everything is working as expected before updating the rest.
+
+You can also refer to this Google guide for detailed steps: https://support.google.com/mail/answer/22370?hl=en
+
+Here’s a quick step-by-step for convenience:
+Open Gmail and click the ⚙️ (Settings) icon → “See all settings”
+Go to the Accounts and Import tab
+Under Send mail as, locate the affected email address
+Click Delete next to that address
+Click Add another email address
+Enter the email details and proceed
+Complete the verification process (check inbox for the code)
+Once added, select it as the “From” address and try sending a test email
+
+After testing with one address, please let me know how it goes.
+
+If the issue continues, feel free "
+19c9a906bf4c678a,Hiver Support | Thefreewebsiteguys.com | Emails reopening,,Bug / Issue,Bug / Issue; Shared Inbox & Email,3,,"Hi Sophia,
+
+I wanted to share an update regarding the issue with old emails getting reopened in your hello@ shared inbox.
+
+Our engineering team has completed their investigation and implemented the necessary fixes on our end. Following this, the behavior has been stabilized, and you should no longer experience emails reopening automatically.
+
+That said, if you happen to notice any similar behavior again, please don’t hesitate to reach out — we’ll be right here to help.
+
+Thank you again for your patience while we worked through this."
+19d073518dfedd83,sds,hiverhq.co.in,Reports & Analytics,Reports & Analytics,2,,"[image: Logo]
+[image:
+AIorK4wXxoH8RzqrbV9bBBNalbg8TkaZrVX0Gk_RI40ZCkCgBVdpgI-gL2Xn2TMaK1Rk3m4ktMI61Eg]
+* Shrinivas Badri*
+Senior Support Specialist
+
+*www.hiverhq.com | help.hiverhq.com
+*
+
+[image: hii]"
+19cf3c5fab95e065,Hiver Support | Flowfusioncrm.com | Invoice request,grexit.com,Billing & Renewal,Billing & Renewal; Trial & Account,3,"Hi there.
+
+The billing team has received the payment for your Hiver account. Please find the receipt attached. Your account is now up and running. Let me know if you face any challenges.","Hello there,
+
+Building on our earlier discussion over chat, I’m following up here as we couldn’t complete our conversation there.
+
+Were you able to access the shared inbox via Hiver?
+
+If you’re still experiencing any hiccups, I’d recommend booking a quick call from here or starting an instant chat with us so we can help troubleshoot the issue in real time.
+
+Looking forward to your feedback."
+19cc89660e9dd9d3,Hiver Support | elakkiya2223 | Chat Follow Up,gmail.com,Trial & Account,Trial & Account; Reports & Analytics,3,"Hi Aishwarya!
+
+Thank you so much for your assistance and helping me with the Knowledge
+base.
+
+Have a great day :)
+
+Thanks & Regards
+Elakkiya","You are most welcome Elakkiya! :)
+
+Wishing you the same and more."
+19caeb196b4b6d57,Hiver Support | Xeniahs.com | Embedded Image Not Rendering in Email,,Bug / Issue,Bug / Issue; Shared Inbox & Email,3,,"Hi Edlir,
+
+I just wanted to follow up and check if you had a chance to review our previous emails.
+
+When you have a moment, please feel free to initiate a chat with us at your convenience so we can gather a few additional details needed by our engineering team for further investigation.
+
+Looking forward to hearing from you."
+19ca0d8d709cad41,this is the ultimate test,,Uncategorized,Uncategorized,3,,test again!
+19c9ffb24d6bc1b7,Hiver follow-up | neighbourhood.com,neighbourhood.com,Trial & Account,Trial & Account; Permissions & Users,3,"Yes please, thank you!","Thanks for confirming, Jared – I’ve taken down the trial as requested. Hope you have a lovely weekend! 😊"
+19c95c5dd9c70b6f,Hiver follow-up | andrewstechnology.com (Customer Portal),andrewstechnology.com,Reports & Analytics,Reports & Analytics; Import & Migration,3,"Thank you for your response. Another item I just noticed that would not
+allow us to move forward with the Customer Portal is not allowing pasting
+images into a ticket submission. I realize that there is the ability to
+upload files but pasting images into support inquires to provide detail is
+important.","Hi Steve,
+
+As you mentioned, the customer portal currently supports uploading attachments, but it doesn’t allow pasting images into the message body, as that field is intended for text only. However, I’m happy to share this as a feature enhancement request with my product team for their consideration.
+
+Please let us know if you have any additional feature requests."
+19c95106e85e59c9,Hiver follow-up | prosportinc.com (Search),,Bug / Issue,Bug / Issue; Shared Inbox & Email,3,,"Hi Eddie,
+
+Thank you for taking the time to connect with us on chat earlier.
+
+I’m glad we were able to get this sorted out and that the Search Conversation option is working as expected now. If anything else comes up, we’re always here to help.
+
+Have a great rest of your day."
+19c57e164d54e70c,Hiver follow-up | trading-point.com,grexit.com,Bug / Issue,Bug / Issue,3,"Hi Adrianos and Christina,
+
+Thank you for your patience while we reviewed this.
+
+I’m happy to let you know that the issue where emails marked as “Closed” were appearing under the “Unresolved” tab has now been resolved. We’ve verified the behavior on our end, and things should be working as expected going forward.
+
+Please refresh your Gmail page for the changes to take effect.","Hi Adrianos and Christina,
+
+Thank you for your patience while we continue to review this.
+
+The issue regarding the 'Closed' status email appearing in the 'Unresolved' tab is still under investigation with our engineering team. They’re digging into the behavior in detail, and we’ll need a bit more time to complete the analysis.
+
+We’ll share a concrete update with you by Friday, February 20, 2026.
+
+Appreciate your understanding in the meantime."
+19c71e083545dbee,Hiver Support | Agrisku.com | Email Sync Delay,beryllinegroup.com,Integrations,Integrations; Shared Inbox & Email,3,"Hi Harsha,
+
+Thank you for the detailed breakdown and for investigating the email
+headers. I appreciate the clarification regarding the sync timing.","Hi Edwin,
+
+Thank you for your patience. I wanted to share a more detailed breakdown of the email headers to clearly show when the message actually entered Google’s mail system.
+
+From the email headers, here’s what we see:
+
+Key header entry (earliest received hop):
+from unknown (HELO relay.amwins.com)
+
+[110.10.118.14] by relay25.amwins.com with ESMTP
+
+Wed, 11 Feb 2026 12:18:02 -0500This line indicates that:
+
+The email was first handed off by the sender’s mail infrastructure (amwins.com)
+The earliest SMTP transaction occurred on February 11, 2026
+There are no earlier “Received” headers showing delivery before this date
+
+Subsequent headers then show the message being relayed through Google’s mail servers immediately after this handoff, which is when it became available to the shared mailbox and visible in Hiver.
+
+What this confirms:
+The email was not received by Google before February 11th
+Hiver did not have access to the email prior to this point
+The delay occurred before the email reach"
+19c7cd9e6515b20d,Hiver support | prosportinc.com | Hiver OMNI crashing intermittently,prosportinc.com,Bug / Issue,Bug / Issue,3,"Thank you and have a wonderful weekend
+
+Through our commitment, transparency, and communication, we are invested in understanding and helping grow your business.
+
+[cid:08060a18-c956-450e-99cd-b717460c9da4]
+
+Eddie Woods | Customer Experience Director
+
+(o) 866-990-0341<tel:> (c) (479)-899-8630<tel:>
+
+[cid:e5453933-41ea-4f0d-961b-448a138dd54a] eddie.woods@prosportinc.com<mailto:eddie.woods@prosportinc.com>
+
+[cid:51eb6ffa-a910-4874-83d2-5234258ef13f] sales@prosportinc.com<mailto:sales@prosportinc.com>
+
+[cid:03930d1f-be9c-45ae-bdf5-2dbeaf575ded] www.prosportexpress.com","Hello Eddie,
+
+Thank you so much for your patience and understanding while we worked through this.
+
+I’m happy to share that our engineering team has identified the root cause of the issue and has implemented comprehensive fixes on their end. They will also continue to closely monitor Hiver’s performance to ensure everything remains stable.
+
+You should no longer experience any crashes. However, if you notice anything unusual or have any concerns, please don’t hesitate to reach out — I’ll be more than happy to assist you right away.
+
+Looking forward to hearing your feedback."
+19c66574b26a27c0,Hiver follow-up | twobliving.com (Knowledge Base),twobliving.com,Bug / Issue,Bug / Issue,3,"Great, thank you!
+
+Michael Price
+
+2B Living Property Management | Director of Property Management
+
+michael@twobliving.com | 415-722-0058 (direct)
+
+DRE# 02037107
+
+LinkedIn
+
+*Resident Services: *residentservices@twobliving.com | (650) 763-8552
+
+www.twobliving.com
+626 El Camino Real, San Carlos, CA (HQ), 2744 11th St. E05, Oakland, CA
+94601
+[image: facebook]
+[image: linkedin]
+[image: instagram]
+Join Our Team - Best Place to Work and Fastest Growing","Hi Michael,
+
+I wanted to share a quick update regarding the formatting issue in the Contact Us section of your Knowledge Base.
+
+We’ve released an update, and the issue causing the fields to appear compressed has now been resolved. Everything should display correctly going forward.
+
+If you notice anything unexpected, I’ll be happy to take a closer look. Thank you for your patience while we worked on this."
+19c77022c852b4f3,Hiver Support | nextgenpersonalfinance.org | Knowledge Base Contact Form Issues,ngpf.org,Bug / Issue,Bug / Issue,3,"Great! Thank you for the update, and for the fix. We appreciate you!
+
+Christian
+
+Christian Sherrill (he/him)
+Director of Teacher Success
+
+christian@ngpf.org
+
+860.248.9075
+
+San Francisco, CA","Hi Christian,
+
+I wanted to share a quick update regarding the formatting issue in the Contact Us section of your Knowledge Base.
+
+We’ve released an update, and the issue causing the fields to appear compressed has now been resolved. Everything should display correctly going forward.
+
+If you notice anything unexpected, I’ll be happy to take a closer look. Thank you for your patience while we worked on this."
+19c6cf4fc52fa840,Hiver Support | Greminders.com | Hiver Scheduled Call,,Permissions & Users,Permissions & Users,3,,"Hello Xeaira,
+
+Hope you are doing well.
+
+I wanted to follow up on my previous email. When you have a moment, could you please share the Message ID of the email where we tested AI Copilot, along with an open-access link to the Notion page or the template document?
+
+These details will be very helpful for our engineering team as they investigate what may be causing the AI Copilot to return less relevant responses.
+
+Appreciate your help with this, and I look forward to hearing back from you."
+19c76ce4689fb550,Hiver follow-up | heimaleiga.is (Email removal),heimaleiga.is,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,3,"Many thanks for your help, Shrinivas. Have a great weekend.","Always our pleasure, Skúli. 😊"
+19c7195ceb0b9d12,Hiver follow-up | xeniahs.com (Notifications),xeniahs.com,Permissions & Users,Permissions & Users; Reports & Analytics,3,"[cid:f03e9c81-1c98-4002-ac60-e4b9dbe9451c]
+
+[cid:882019ca-e4ae-462d-af0a-591aa684ff28]
+
+Please check the notification in the app
+
+[Xenia logo]
+
+Edlir Molla | Area Manager Crew and Distribution
+edlir.molla@xeniahs.com<mailto:edlir.molla@xeniahs.com> | www.xeniahs.com
+
+Xenia S.p.A. SB | Via Falzarego 1, 20021 Baranzate Milano | Via A. Gramsci 79, 66016 Guardiagrele | Italy
+Branch Office - Xenia Balkan Service | Donika Kastrioti, Pallati 14, Tirana | Albania
+
+——————————————————————————————————————————————————————————————————————————
+
+[foglia]
+
+Please consider the environment before printing this e-mail
+
+Il presente è un indirizzo e-mail aziendale: NON deve essere in alcun modo utilizzato per comunicazioni di carattere personale/privato. Il contenuto della presente comunicazione
+è accessibile a tutti i soggetti autorizzati nel contesto dell’organizzazione aziendale e potrebbe esserlo altresì a collaboratori terzi soggetti pubblici o privati. Trattiamo i dati personali
+contenuti nella prese","Hi Edlir,
+
+Thanks for reaching out via chat earlier today! We’d like to take a closer look at your notifications and the automatic logout behaviour – could you please block some time on our Calendly? This will allow us to troubleshoot in real-time."
+19c6c1e15ca23459,Replacing old Hiver user with a new user,heidi.com,Permissions & Users,Permissions & Users; Billing & Renewal,3,"Hi Aishwarya,
+
+Hope you're well.
+
+Thanks so much for following up, sorry I forgot to get back to you.
+
+I followed the steps you mentioned and all is good now :)
+
+Appreciate the prompt help.
+
+Thanks again and have a great day!","Hello Andrea,
+
+Hope your Wednesday is going well.
+
+I wanted to follow up on my previous email regarding your billing. Did you get the opportunity to review it.
+
+If you have any questions or would like me to walk you through the steps, I’d be more than happy to help further.
+
+Looking forward to your feedback."
+19bb2e1e56f1535f,Tenable Subscription Showing as Suspended,,Trial & Account,Trial & Account; Billing & Renewal,3,,Thank you for your help.
+19be0ed60c602505,Harbour- Hiver Setting Up Auto Replies,shopharbour.com,Automation & Rules,Automation & Rules; Shared Inbox & Email,3,"Reshma and Hiver Team,
+
+Gillian is no longer with Harbour.
+
+I will try to adjust based on your instructions but may need to book a
+call. Appreciate the support!","Hi Luis,
+
+Thank you for the update, and noted about Gillian.
+
+Please feel free to try the setup when you get a moment, and if you’d like us to walk through it together, just let me know and we’ll be happy to jump on a quick call.
+
+We’re always here if you need anything further."
+19c6858b29f29557,Hiver Support | Veseris.com | Automation UI Query,,Automation & Rules,Automation & Rules; Import & Migration,3,,"Hello Mike,
+
+I wanted to build on my previous email and share a quick update regarding Option 2.
+
+Our product team has confirmed that by mid-March, they expect to migrate your account to the newer Automation UI without requiring you to recreate the two existing automations. By then, support for bullet points within automations should be rolled out, which means your current setup can remain unchanged.
+
+If there are no immediate blockers while using the current Automation UI, we can plan for the migration in March once the update is live.
+However, if you’re experiencing any challenges right now and would prefer to move to the newer UI sooner, we can proceed with the migration earlier — with the understanding that the two automations would need to be recreated without bullet points.
+
+I completely understand that workflow continuity is important, so please let me know what works best for you, and I’ll coordinate accordingly.
+
+Looking forward to your thoughts."
+19c5841715e79e06,Hiver follow-up | storehjul.no (WooCommerce),storehjul.no,Integrations,Integrations; Shared Inbox & Email,3,"Here is all the info for that email:
+
+Received: from 300342089616 named unknown by gmailapi.google.com with
+HTTPREST; Thu, 12 Feb 2026 04:59:37 -0800
+Received: from 241780100329 named unknown by gmailapi.google.com with
+HTTPREST; Thu, 12 Feb 2026 04:58:51 -0800
+Received: from 241780100329 named unknown by gmailapi.google.com with
+HTTPREST; Thu, 12 Feb 2026 04:58:51 -0800
+Date: Thu, 12 Feb 2026 04:58:51 -0800","Hello Tor,
+
+Thank you for sharing the Message-ID — I really appreciate you taking the time to provide that.
+
+Upon reviewing the email logs, I noticed that the “From” address on this message is post@storehjul.no, which appears to be your shared mailbox address. Since the WooCommerce widget is designed to automatically pull customer data based on the email address in the “From” field, it is currently recognizing post@storehjul.no as the sender.
+
+In this case, the customer’s actual email address is present in the “Reply-To” field rather than the “From” field. Because of this, the widget won’t automatically fetch the customer details. To view the correct customer information, you’ll need to manually switch the email address in the activity panel to the customer’s email.
+
+I completely understand how this behavior can feel a bit confusing. However, this is the expected design, as the widget strictly references the “From” field when matching customer records.
+
+Should you have any questions, p"
+19dbc40d96d9e27a,Hiver Support | Tenable.com | Automatic “From” address selection in the compose window,,Shared Inbox & Email,Shared Inbox & Email,2,,"Hey Maximo,
+
+Hope you are doing well.
+
+Just following up on my previous email to check if you had a chance to try the method I suggested. If you have any questions, I’d be happy to help further.
+
+Looking forward to your feedback."
+19dbb7d2294a59b2,Hiver follow-up | fruktleveransen.se (Billing),,Billing & Renewal,Billing & Renewal; Trial & Account,2,,"Hi Danka,
+
+I’m following up on the note we shared earlier regarding your billing status.
+To confirm, there are currently no outstanding payments or pending invoices on the active trial associated with danka@fruktleveransen.se
+
+If you’d like, we can review any specific billing or account details further for you. Just reply to this email and we’ll be happy to help."
+19db55e225e3717b,Hiver Support | Datacenter-forum.com | Old Email Sync,grexit.com,Integrations,Integrations; Import & Migration,2,"Hi Kim,
+
+Just to clarify on old email sync:
+For Shared Labels, you can enable Sync Old Emails from Hiver icon > Admin Panel > Shared Labels > Create Shared Label > Advanced Settings.
+Once enabled, any new user added to that shared label will have up to 90 days of existing emails synced to their account.
+For Shared Inboxes, old email sync happens automatically, and there is no toggle available in the Admin Panel.
+
+Feel free to reach out to us if you have any concerns.","Hi Kim,
+
+Thanks for your time over the chat earlier!
+
+I wanted to follow up with an additional detail on old email sync for Shared Labels, as there’s a specific setting available for them that I missed mentioning during our chat.
+
+For shared labels, you can enable old email sync manually by following these steps:
+
+Click on the Hiver icon at the top-right corner and open the Admin Panel
+Navigate to the Shared Labels section from the left end side panel and select ""Create Shared Label""
+On the bottom of the Shared Label you will see ""Advanced Settings "" option, click on it and toggle the ""Sync Old Emails"" for that specific label.
+
+Enabling this ensures that whenever a new user is added to the shared label, up to 90 days of existing emails within that label are synced to their account.
+
+For Shared Inboxes, the old email sync takes place automatically and there isn’t a toggle available in the Admin Panel.
+
+If you have any further questions, I’d be more than happy to help.
+
+Wishing you a won"
+19db605523460e76,Hiver follow-up | lumi-app.com,grexit.com,Shared Inbox & Email,Shared Inbox & Email; Training & Demo,2,"Hi there,
+
+Just following up on this — were you able to switch from the Demo Shared Inbox to your actual Shared Inbox and see the tags created under AI Tagging?
+
+If you’re still unable to see them, please reply with a screenshot after switching the inbox, and we’ll check this further.","Hi there,
+
+The reason you weren’t able to see the Tags you created under AI Tagging is that the Demo Shared Inbox was selected. If you click on the dropdown at the top right and switch to your actual Shared Inbox, you should be able to view the Tags correctly.
+
+Let me know if you still don’t see them after switching."
+19dbb7011e0e5fc9,Test,,Reports & Analytics,Reports & Analytics,2,,"asDasddas
+[image: Logo]
+[image:
+AIorK4wXxoH8RzqrbV9bBBNalbg8TkaZrVX0Gk_RI40ZCkCgBVdpgI-gL2Xn2TMaK1Rk3m4ktMI61Eg]
+* Shrinivas Badri*
+Senior Support Specialist
+
+*www.hiverhq.com | help.hiverhq.com
+*
+
+[image: hii]"
+19dba33df3b9b7a4,"Spreadsheet shared with you: ""High traffic GP sites 2026""",google.com,Permissions & Users,Permissions & Users; Trial & Account,2,"I've shared an item with you:
+
+High traffic GP sites 2026
+https://docs.google.com/spreadsheets/d/192lg-2Ss4SEZnTft-EY2YLTVmTViSCTOT6AggWg12Io/edit?usp=sharing&ts=69ea092e
+
+It's not an attachment -- it's stored online. To open this item, just click
+the link above.
+
+Boost your SEO and organic traffic with our expert guest posting and
+content writing services. Get high-quality backlinks that deliver real
+results.",
+19db8c1c36f29665,"[Product Update] Name update for Vertex AI and Data and Analytics products starting Apr 22, 2026",google.com,Reports & Analytics,Reports & Analytics; Billing & Renewal,2,"Your projects, configurations, and pricing will remain unchanged.
+
+MY CONSOLE
+
+Hello Hiver,
+
+On April 22, 2026, at Google Cloud Next, we announced the evolution of the
+Vertex AI Platform into the Gemini Enterprise suite. As part of this
+transition, Vertex AI Platform is now part of the Gemini Enterprise Agent
+Platform.
+
+Additionally, we have updated several Data Analytics product names to be
+more descriptive and easier to understand. These changes include:
+
+Dataplex Universal Catalog is now Knowledge Catalog
+BigLake is now Lakehouse
+Dataproc is now Managed Service for Apache Spark
+Composer is now Managed Service for Apache Airflow
+Looker Studio is now Data Studio
+
+What you need to know
+
+Your projects, configurations, and pricing will remain unchanged. The name
+changes will be reflected across your projects, Google Cloud console,
+documentation, legal terms, and pricing pages over the coming months. See
+below for more details.
+
+Here are the three key updates to expect:
+
+Product and featu",
+19dafa4ee8c9597b,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.5.6
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19daec2b5e63ab85,New owner for hiverhq.com,googlemail.com,Permissions & Users,Permissions & Users; Trial & Account,2,"New owner for hiverhq.com
+
+To: Owner of hiverhq.com,
+
+Google has identified that markops@grexit.com has been added as an owner of
+hiverhq.com.
+
+Property owners can change critical settings that affect how Google Search
+interacts with your site. It's important that only people who need this
+level of access have owner status. Be sure to revoke this role when it's no
+longer needed.
+
+Recommended action:
+
+1
+
+Manage property users and permissions
+
+To manage property users and permissions, visit Users and permissions page
+
+Manage users
+
+2
+
+Don't recognize this owner?
+
+If you don't recognize the new owner, you might need to investigate this a
+little more.
+
+Don't know this person
+
+Related resources:
+
+Read more about managing multiple users and their permission levels.
+
+Ask questions in our forum for more help - mention message type
+[WNC-627102].
+
+Message type: [WNC-627102]
+
+You've received this transactional email because your site is listed in
+Google Search Console. You may unsubscribe from th",
+19dac017760275eb,Manage emails in ... - This should be a Note.  Let's use th...,docs.google.com,Permissions & Users,Permissions & Users; Trial & Account,2,"Akshaya Srikanth (akshaya.s@grexit.com) mentioned you in a comment in the
+following document
+Manage emails in Hiver Shared Inbox
+(https://docs.google.com/document/d/1IQGkA39o7VEaRVUN-wIiB9MMXk1Hhh0NW8XvUa6u1dc/edit?disco=AAAB4sCqVXw&usp=comment_email_document&ts=69e666c4&usp_dm=false&tab=t.0)
+
+1 comment
+
+.
+Akshaya Srikanth
+| Early Access:
+This should be a Note.
+
+Let's use this as the standard template for all EA Notes -
+
+Note: This feature is currently in an early access program. To enable it
+for your account, reach out to us at @support@hiverhq.com
+
+Open
+(https://docs.google.com/document/d/1IQGkA39o7VEaRVUN-wIiB9MMXk1Hhh0NW8XvUa6u1dc/edit?disco=AAAB4sCqVXw&usp=comment_email_discussion&ts=69e666c4&usp_dm=false)
+
+Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA
+
+You have received this email because you are mentioned in this thread by
+Akshaya Srikanth (akshaya.s@grexit.com). Change what Google sends you
+(https://docs.google.com/document/u/108200233869842800462/docos/no",
+19d96025dbe8b87f,We're validating your Core Web Vitals issue fixes for site hiverhq.com,googlemail.com,Bug / Issue,Bug / Issue; Trial & Account,2,"We're validating your Core Web Vitals issue fixes for site hiverhq.com
+
+Google has started validating your fix of Core Web Vitals issues on your
+site. Specifically, we are checking for 'LCP issue: longer than 4s
+(mobile)', which currently affects 769 pages.
+
+Validation can take a few days; we will send you a message when the process
+is complete. You can monitor the progress of the test by following the link
+below.
+
+See validation flow progress
+
+Message type: [WNC-10030260]
+
+You've received this transactional email because your site is listed in
+Google Search Console. You may unsubscribe from this type of message or add
+partners who should receive messages for this Search Console account
+
+Google LLC, 1600 Amphitheatre Parkway Mountain View, CA 94043",
+19d95763a3e540a1,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.5.5
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19d92b271620b474,"Spreadsheet shared with you: ""High Guality Guest posting (Sky Seo)""",google.com,Permissions & Users,Permissions & Users; Trial & Account,2,"I've shared an item with you:
+
+High Guality Guest posting (Sky Seo)
+https://docs.google.com/spreadsheets/d/1cT8K_LNJxCuIi1UcY_71qEF10QyFv78S4lFJ3-x9eDU/edit?usp=sharing&ts=69dfec24
+
+It's not an attachment -- it's stored online. To open this item, just click
+the link above.",
+19d9181f980f7661,"Item shared with you: ""April 2026 Pineapple Mortgage Handbook & Plan Review.pdf""",google.com,Permissions & Users,Permissions & Users; Billing & Renewal,2,"I've shared an item with you:
+
+April 2026 Pineapple Mortgage Handbook & Plan Review.pdf
+https://drive.google.com/file/d/1x2RRBjJJqmkGqCpW7b9Ytrl_4J0GHQu-/view?usp=sharing&ts=69df9e32
+
+It's not an attachment -- it's stored online. To open this item, just click
+the link above.",
+19d4423f9cdb5de6,Email Not Appearing in Primary Inbox | Internal,,Integrations,Integrations; Automation & Rules,2,,RCA by engg:
+19d8b84e05f20df7,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.5.4
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19d8b0ec3340edbc,Monitor the Google Search traffic to hiverhq.com,googlemail.com,Bug / Issue,Bug / Issue; Reports & Analytics,2,"From: Google Search Console
+
+Subject:
+Monitor the Google Search traffic to hiverhq.com
+
+To: Owner of hiverhq.com,
+
+Google systems confirm that on April 12, 2026 we started collecting Google
+Search impressions for your website in Search Console. This means that
+pages from your website are now appearing in Google search results for some
+queries. Here’s how you can monitor your site’s Search performance using
+Search Console.
+
+**Track your website’s performance:**
+
+1. Check your top pages on Google Search
+See top pages
+(https://c.gle/ADMV5J-5KJD0IUXLXJp74kXns5o022QRcMcPdQF5AS2JTMTTJ77Pyfp8Oa_hT17ICEqRXycsqxusuwsASaIGZBVq-iFYYNAlClzwj0FnyPZvVD1E9ZyCbEWatluxA93gIcxVXhaKfs-TbqpeEuEipaxiZbJ1yF7A5qo6aI1JWkyDnIxQoh1zKDDx3h3V9I36VHCwK3hhtreGisIerJoh5HtJ3ppsUPD_uWVfiAIcAZf4BzOFlN9f_FYOuuT0CMfZdYiQFXFFA-MNZUJ2h7K3tJ7Q7LkW0E8fIb7XSHz-nP-ijUIZGHItxvunSHJqau6R1-QXl8VHp0SaBbCT-wjEQg-7y0cdgndmwdwoNsTnj2Gq0zeRCdPYW5RuuRgdObsgdGqZF-zwlCDHeg)
+Check your top pages in the Performance Report to monitor how ma",
+19d801c4f18c1790,"Spreadsheet shared with you: ""Affordable Guest Posting Websites""",google.com,Permissions & Users,Permissions & Users; Trial & Account,2,"I've shared an item with you:
+
+Affordable Guest Posting Websites
+https://docs.google.com/spreadsheets/d/1mYL7qvIkGKiyncQoqvR3oXdxBL-NyLI2L-_MG7NSBD4/edit?usp=sharing&ts=69db2a0f
+
+It's not an attachment -- it's stored online. To open this item, just click
+the link above.
+
+we are providing paid guest post are you interested??",
+19d4a4eca03d49ed,Hiver follow-up | idalab.de (@mention),,Bug / Issue,Bug / Issue; Shared Inbox & Email,2,,"Hi Paul,
+
+I’m happy to share that we’ve released an update which resolves the issue you reported.
+
+Please refresh your Gmail to ensure the latest changes are applied. You should now be able to @mention all relevant users when using Notes with the Shared Label.
+
+Thank you again for your patience while we worked on this."
+19d718899f770c29,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.5.3
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19d6cece594123dd,New reasons prevent pages from being indexed on site http://hiverhq.com/,googlemail.com,Trial & Account,Trial & Account; Permissions & Users,2,"From: Google Search Console
+
+Subject:
+New reason preventing your pages from being indexed
+
+Search Console has identified that some pages on your site are not being
+indexed due to the following new reason:
+* Blocked due to other 4xx issue
+
+If this reason is not intentional, we recommend that you fix it in order to
+get affected pages indexed and appearing on Google.
+
+**Open indexing report**:
+https://c.gle/ADMV5J8Se4Es-sRymTxyf44wiokhGHzErw26gw_cRemr-jEvgvHtOYNNbLSKkaR1c1_GqieSWi4Pso72vHCVMoECzSn1JRykMsDmhkrzE4jZNcMlgq058ql7KiW6J7b27KuzSZ2UGL7Gusv8X2PIY2uuccBDgR-WH1YV4z6s4q3wBkYQQuW6UOzQ7Q_-QLRM4z1E8Ml9Ddept38FhHsKMFrbX19C1ZM2mDJ2k9ZBgkYYeEDVKNRSE9MHhwZnnOtomA5hjxWEOwfMnU-hWmfVusKcLOSuluoFUcgLPclm1cfx77f4SknUXd3l1z7t6FTxABH26s6bgBpFu23hDfIs
+
+----------
+Google LLC, 1600 Amphitheatre Parkway Mountain View, CA 94043
+You've received this transactional email because your site is listed in
+Google Search Console.
+To opt out of this message in the future, visit:
+
+Add partners who should receive ",
+19d6b40c916aa9b9,Security alert,googlemail.com,Trial & Account,Trial & Account; Permissions & Users,2,"[image: Google]
+A new sign-in on Mac
+
+support@grexit.com
+We noticed a new sign-in to your Google Account on a Mac device. If this
+was you, you don’t need to do anything. If not, we’ll help you secure your
+account.
+Check activity
+
+You can also see security activity at
+https://myaccount.google.com/notifications
+You received this email to let you know about important changes to your
+Google Account and services.
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+19d6b40c38caf0f0,New sign-in using a backup code,googlemail.com,Trial & Account,Trial & Account; Permissions & Users,2,"[image: Google]
+An 8-digit backup code was used to sign in
+
+support@grexit.com
+An 8-digit backup code - rather than a verification code from your phone -
+was just used to sign in to your Google Account support@grexit.com. You
+have 9 backup codes remaining. You can get more here
+.
+
+If you used a backup code due to a problem with your phone, you can update
+your 2-Step Verification settings
+.
+You can add a rescue phone number
+, generate more
+backup
+codes , or set
+up a smartphone app
+to generate
+your codes - the app works even when you don't have phone or data
+connectivity.
+
+*Don't recognize this activity?*
+Review your recently used devices
+
+now.
+You can also see security activity at
+https://myaccount.google.com/notifications
+You received this email to let you know about important changes to your
+Google Account and services.
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+19d67c4777ef1081,Transcript: Chat with jason@outspark.co.uk #2359,,Billing & Renewal,Billing & Renewal; Trial & Account,2,,"Hey Rohan,
+
+This cx has moved to free. FYI please"
+19d67cfdf87fa6ec,Transcript: Chat with emma.johnsson@outofhome.se #2360,,Trial & Account,Trial & Account; Billing & Renewal,2,,"Hi Rohan,
+
+FYI please"
+19d43805ce37534e,Hiver chat followup | Ladymakeup (Label mismatch),,Bug / Issue,Bug / Issue; Automation & Rules,2,,"Hey Dominik,
+
+Hope you’re doing well.
+
+Just checking in—has the issue been resolved on your end, or are you still experiencing the same behavior?
+
+If you have any new examples, please feel free to share the Message-IDs, and I’ll be happy to take a closer look."
+19d5160ea1ceea51,Hiver chat followup | Highlandsgroup (Shared email),,Shared Inbox & Email,Shared Inbox & Email; Trial & Account,2,,"Hi Mitchell,
+
+Thanks for your patience while we reviewed this. I wanted to share a clear update on the behavior you observed.
+
+Based on our investigation, this is expected behavior given how the email was routed. Since accounts@highlandsgroup.com.au is configured as a Google Group, when Richard sent the reply, Gmail applied a SENT label to the message as part of the group distribution.
+Because of this, Hiver interpreted the email as being sent by a mailbox member. In such cases, the system does not automatically reopen the conversation, which is why the status remained Closed.
+
+To summarize:
+The reply was successfully received in the mailbox
+Gmail marked it with the SENT label due to Google Group behavior
+Hiver treated it as a sent email and did not reopen the conversation (expected behavior)
+
+If needed, the conversation can be manually reopened from the Hiver interface."
+19d66314ad262457,Your March Search performance for hiverhq.com,googlemail.com,Reports & Analytics,Reports & Analytics; Trial & Account,2,"Your March performance
+on Google Search
+
+hiverhq.com
+
+16.5K
+
+Clicks (web)
+
+5.33M
+
+Impressions (web)
+
+669
+
+Pages with
+first impressions
+(estimated)
+
+Your content achievements
+
+Top growing pages
+
+Compared to previous month
+
+Page
+
+Clicks (web)
+
+https://hiverhq.com/blog/cancellation-email-template
+
++106
+
+https://hiverhq.com/hiver-chrome-extension
+
++105
+
+https://hiverhq.com/blog/best-free-helpdesk-ticketing-software
+
++92
+
+Top performing pages
+
+Page
+
+Clicks (web)
+
+https://hiverhq.com/
+
+4.81K
+
+https://hiverhq.com/tools/free-ai-email-generator
+
+986
+
+https://hiverhq.com/careers
+
+617
+
+Full report
+
+How do people find you?
+
+Top growing queries
+
+Compared to previous month
+
+hiver login
+
++66 clicks (web)
+
+hiver bangalore
+
++36 clicks (web)
+
+hiver gmail
+
++28 clicks (web)
+
+Top performing queries
+
+Query
+
+Clicks (web)
+
+hiver
+
+3.99K
+
+hiver careers
+
+294
+
+hiver login
+
+217
+
+Full report
+
+Learn about your audience
+
+Devices
+
+By clicks (web)
+
+Desktop Mobile Tablet
+
+12.8K 3.57K 116
+
+Full report
+
+Top countries
+
+By ",
+19d4f71eb8f21b78,Hiver follow-up | bluea.co.uk (Delivery failure emails),,Shared Inbox & Email,Shared Inbox & Email; Automation & Rules,2,,"Hi Harry,
+
+Checking in to see if you need any help with setting this up or if there’s anything else I can assist you with."
+19d5122ded863af0,Hiver chat followup | Iaminharmony (Custom Fields),,Bug / Issue,Bug / Issue,2,,"Hi Sara,
+
+This has now been completed.
+
+The requested custom fields have been successfully deleted, and you should be able to create new ones without any issues.
+Please feel free to reach out if you need any further assistance—we’re happy to help."
+19d5c7e1efde3657,100% of budget expected to be reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+100% of budget expected to be reached
+
+Billing account: Prod Billing
+
+Apr 5, 2026, 12:14 AM
+
+Budget Amount Budget Period
+
+₹15,000.00 Apr 1, 2026 – Apr 30, 2026
+
+Your billing account ""Prod Billing"" is expected to reach 100% of the budget
+of ₹15,000.00 by the end of the current budget period Apr 1, 2026 through
+Apr 30, 2026.
+
+Budget Name
+Hiver Monthly
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
+19d575ac2f677f16,90% of budget expected to be reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+90% of budget expected to be reached
+
+Billing account: Prod Billing
+
+Apr 4, 2026, 12:17 AM
+
+Budget Amount Budget Period
+
+₹15,000.00 Apr 1, 2026 – Apr 30, 2026
+
+Your billing account ""Prod Billing"" is expected to reach 90% of the budget
+of ₹15,000.00 by the end of the current budget period Apr 1, 2026 through
+Apr 30, 2026.
+
+Budget Name
+Hiver Monthly
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
+19d4f678224d30ba,henlo,googlemail.com,Custom Domain & Setup,Custom Domain & Setup; Reports & Analytics,2,"** Address not found **
+
+Your message wasn't delivered to akshay@grxeit.com because the domain grxeit.com couldn't be found. Check for typos or unnecessary spaces and try again.
+
+Learn more here: https://support.google.com/mail/?p=BadRcptDomain
+
+The response was:
+
+DNS Error: DNS type 'mx' lookup of grxeit.com responded with code NXDOMAIN
+Domain name not found: grxeit.com For more information, go to https://support.google.com/mail/?p=BadRcptDomain","[image: Logo]
+
+*Akshay Kumar Adheesh*
+Support Manager, Hiver
+
+*Love Hiver? Refer a friend.
+*
+www.hiverhq.com | help.hiverhq.com
+
+[image: https://cdn.hiverhq.com/chat-support/hiver-chat.html]"
+19d4dd5e97f93729,Hiver follow-up | languageburo.com (Extension),,Bug / Issue,Bug / Issue,2,,"Hi Valentina,
+
+Just checking in on this.
+
+Could you let me know if things are working fine now? If you're having any trouble, feel free to start a chat for immediate assistance."
+19d4f58ed3fa2923,Transcript: Chat with akshay@grexit.com #2195,grexit.com,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,2,"Hi Akshay
+
+Hope you’re doing well! I’m reaching out because you recently shared positive feedback, and it made us really happy to hear that Hiver has been working well for you.
+
+Would you be open to spending 2–3 minutes leaving a quick review on G2?
+
+Your feedback helps other teams discover Hiver and helps us keep improving.
+
+Leave a review here
+
+Thank you so much — really appreciate your support!","Transcript for id: 2195
+
+Visitor: Akshay Kumar (akshay@grexit.com)
+
+Assignee: Akshay Kumar Adheesh
+
+Initiated From:
+
+https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Akshay Kumar
+
+02 Apr, 17:58 PM
+
+Visitor: Valentina (valentina@languageburo.com)
+
+Assignee: Shrinivas Badri
+
+Initiated From: https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Valentina 02 Apr, 10:21 AM
+
+my and my team hiver is no longer working
+
+Shrinivas Badri 02 Apr, 10:21 AM
+
+Hi there, Valentina.
+
+Valentina 02 Apr, 10:21 AM
+
+can you help with that?
+
+Shrinivas Badri 02 Apr, 10:21 AM
+
+What seems to be going wrong? Could you tell us a bit more about this?
+
+Shrinivas Badri 02 Apr, 10:22 AM
+
+Are you not able to access your Shared Inboxes? Are the Hiver elements not loading in Gmail? A screenshot highlighting the problem will be really helpful.
+
+Shrinivas Badri 02 Apr, 10:41 AM
+
+Hi Valentina, are we still connected?
+
+Shrinivas Badri 02 Apr, 10:55 AM
+
+It appears that you've had to step away from this ch"
+19d4f56674e9ed41,Transcript: Chat with akshay@grexit.com #2194,grexit.com,Trial & Account,Trial & Account; Permissions & Users,2,"Hi Akshay
+
+Hope you’re doing well! I’m reaching out because you recently shared positive feedback, and it made us really happy to hear that Hiver has been working well for you.
+
+Would you be open to spending 2–3 minutes leaving a quick review on G2?
+
+Your feedback helps other teams discover Hiver and helps us keep improving.
+
+Leave a review here
+
+Thank you so much — really appreciate your support!","Transcript for id: 2194
+
+Visitor: Akshay Kumar (akshay@grexit.com)
+
+Assignee: Akshay Kumar Adheesh
+
+Initiated From:
+
+https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Akshay Kumar
+
+02 Apr, 17:55 PM
+
+Visitor: Mark Froemsdorf (mark@tefarch.com)
+
+Assignee: Sommsubhra Datta
+
+Initiated From: https://help.hiverhq.com/
+
+Sommsubhra Datta 02 Apr, 16:55 PM
+
+Hi, Somm here from Hiver support. I'll be helping you today
+
+Mark Froemsdorf 02 Apr, 16:55 PM
+
+hi
+
+Sommsubhra Datta 02 Apr, 16:56 PM
+
+Thank you for reaching out to us, Mark.
+
+Sommsubhra Datta 02 Apr, 16:56 PM
+
+How may I assist you today?
+
+Mark Froemsdorf 02 Apr, 16:56 PM
+
+We are trying to add a new user but when she got the invite email and installed the chrome extension it did not recognize she has been added to our account
+
+Mark Froemsdorf 02 Apr, 16:56 PM
+
+Attachment: [ Click here to download ]
+
+Mark Froemsdorf 02 Apr, 16:57 PM
+
+It is trying to set it up as though she is a separate new user instead of just being added on our ac"
+19d4f5547b02ccb9,Transcript: Chat with akshay@grexit.com #2193,grexit.com,Permissions & Users,Permissions & Users; Bug / Issue,2,"Hi Akshay
+
+Hope you’re doing well! I’m reaching out because you recently shared positive feedback, and it made us really happy to hear that Hiver has been working well for you.
+
+Would you be open to spending 2–3 minutes leaving a quick review on G2?
+
+Your feedback helps other teams discover Hiver and helps us keep improving.
+
+Leave a review here
+
+Thank you so much — really appreciate your support!","Transcript for id: 2193
+
+Visitor: Akshay Kumar (akshay@grexit.com)
+
+Assignee: Akshay Kumar Adheesh
+
+Initiated From:
+
+https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Akshay Kumar
+
+02 Apr, 17:54 PM
+
+Visitor: Susie (smizelle@workingfamilies.org)
+
+Assignee: Aishwarya Uppal
+
+Initiated From: https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Aishwarya Uppal 02 Apr, 17:18 PM
+
+Hi Susie, Aishwarya from the Hiver crew is here to assist you! 🚀
+
+Susie 02 Apr, 17:18 PM
+
+Hello! I am having trouble with a shared filter/label in my ijbox
+
+Susie 02 Apr, 17:19 PM
+
+it's called ""DocuSign"", and I have been trying to remove it from my inbox and I can't seem to access it from Hiver or my gmail settings
+
+Aishwarya Uppal 02 Apr, 17:20 PM
+
+Thanks for flagging the concern with us. Can you please share a snap with me and also confirm if you get any error messages while removing it?
+
+Susie 02 Apr, 17:22 PM
+
+Attachment: [ Click here to download ]
+
+Susie 02 Apr, 17:22 PM
+
+Attachment: [ Click"
+19d318412ce01818,Hiver Support | k5mortgage.com | Closed emails in unassigned,,Bug / Issue,Bug / Issue; Automation & Rules,2,,"Hi Rhea,
+
+I wanted to share a quick update that this issue has now been resolved from our end.
+
+Emails that are auto-closed via Hiver automations should now move out of the Unassigned view and reflect correctly in the Closed view without any delay.
+
+Thank you for your patience while we worked on this."
+19d48f4423d464b0,Update: Shared Inbox Creation Issue Resolved,,Bug / Issue,Bug / Issue; Shared Inbox & Email,2,,"Hi there,
+
+I wanted to follow up on my previous message regarding the shared inbox creation issue.
+
+Just checking if you’ve had a chance to try creating a shared inbox after the fix. Please let me know if everything is working as expected on your end.
+
+If you’re still facing any issues or need any assistance, I’ll be happy to help."
+19d2a964d575f577,Hiver follow-up | diamondere.com (Sender's name),,Shared Inbox & Email,Shared Inbox & Email; Bug / Issue,2,,"Hi Deepa,
+
+I wanted to share an update regarding your request to keep agent names hidden in email threads and instead use a common sender name (like Diamondere Customer Support).
+
+We’ve completed our initial review with the engineering team, and this behavior is currently expected. At the moment, Hiver reflects the individual agent’s name in replies within an email thread, and there isn’t a way to override this with a generic sender name for all subsequent messages.
+
+That said, we completely understand your requirement to maintain agent anonymity. I’ve shared this as a feature request with our product team, and they will evaluate the feasibility of supporting a consistent, generic sender name across all replies in a thread.
+
+While I’m unable to share a definite timeline yet, please be assured that your use case has been documented and will be considered as part of future improvements."
+19d3e04df3c1f74d,Hiver | Quick follow-up on Hiver emails showing in your inbox,,Uncategorized,Uncategorized,2,,"Hi Kym,
+
+Just checking in on my previous message—were you able to gather the details we had requested?
+
+As a quick reminder, sharing either of the following would really help us move forward with the investigation:
+A screenshot of the email with the expanded To and From fields, or
+The Message-ID of one such email
+Once we have this, we’ll be able to better understand why these emails are appearing in your personal inbox and guide you on the right resolution.
+
+If you’ve already shared this, please feel free to ignore this note. Otherwise, you can simply reply here whenever it’s convenient—I’ll take it forward right away.
+
+Appreciate your time and support on this."
+19d4ae2f2fa4b5c1,Google Cloud Platform & APIs: Your invoice is available for 01BBAF-B991B1-6B4B10,googlemail.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud Platform & APIs
+
+Your Google Cloud Platform & APIs monthly invoice is available. Please find
+the PDF document attached at the bottom of this email.
+
+IMPORTANT: The balance will be automatically charged so you don't need to
+take any action.
+
+Domain 01BBAF-B991B1-6B4B10
+Name GREXIT SOFTWARE PRIVATE LIMITED
+Invoice number 5535716365
+Payments profile ID 8439-5938-1040
+
+If you want to view your payment history or update your payment info, visit
+your account by following the instructions below:
+<ol> <li>Sign in to your <a href='https://console.cloud.google.com'>Google
+Cloud Console</a></li><P/> <li>Open the console <strong>Navigation
+menu,</strong> and select <strong>Billing</strong> <P/> If you have more
+than one Cloud Billing account: <ul> <li>Select <strong>Go to linked
+billing account</strong> to manage Cloud Billing for the current
+project</li> <li>Select <strong>Manage billing accounts</strong> to locate
+a different Cloud Billing account, then select the account you want t",
+19d444c07f3465e4,Hiver follow-up | jetsurety.com (Authentication),,Shared Inbox & Email,Shared Inbox & Email; Bug / Issue,2,,"Hi Sydney,
+
+Just a quick follow-up to confirm that everything looks good on our end with the Shared Inboxes.
+
+Please let us know if anything comes up or if you notice any issues."
+19d4956d9d9d8294,50% of budget expected to be reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+50% of budget expected to be reached
+
+Billing account: Prod Billing
+
+Apr 1, 2026, 6:58 AM
+
+Budget Amount Budget Period
+
+₹15,000.00 Apr 1, 2026 – Apr 30, 2026
+
+Your billing account ""Prod Billing"" is expected to reach 50% of the budget
+of ₹15,000.00 by the end of the current budget period Apr 1, 2026 through
+Apr 30, 2026.
+
+Budget Name
+Hiver Monthly
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
+19d2fd8e70515dc2,Hiver follow-up | diamondere.com (Compose window),,Shared Inbox & Email,Shared Inbox & Email; Bug / Issue,2,,"Hi Deepa,
+
+I’m happy to share that our engineering team has identified the root cause behind the cursor behavior in the compose window. The issue occurred when using the expanded view (three dots) and selecting “Edit subject”, which caused the cursor to jump to the bottom of the email instead of staying in the active typing area.
+
+The fix for this has now been deployed. You should no longer experience the cursor moving unexpectedly while composing replies.
+
+Please do give it a try and let me know if everything looks good on your end, or if you notice anything else."
+19d2c190edd7b7c5,Hiver Support | Southwestsales.com | Issue with forwarded emails,,Bug / Issue,Bug / Issue; Reports & Analytics,2,,"Hello Sydnie,
+
+Hope you’re doing well.
+
+I’m following up on my earlier email regarding the issue with images not showing up when attached in emails, and wanted to check if you’ve had a chance to review it.
+
+Looking forward to your feedback."
+19d240eac6d4208d,Hiver followup | Customizable Status,,Uncategorized,Uncategorized,2,,"Hi Leonard,
+
+Greetings of the day!
+
+Just checking in on the request around customizable statuses. Our Product Manager would be happy to connect and discuss your requirements in detail.
+
+You can use this link to pick a time that works best for you.
+
+Looking forward to your thoughts."
+19d3ff2b5927934b,Hiver follow-up | armstrongtransport.com,armstrongtransport.com,Bug / Issue,Bug / Issue; Automation & Rules,2,ok thank you,"Hi Sarah,
+
+Following up on our call earlier – it looks like the Auto Assignment was slightly delayed during the test we ran together. After the call, we sent a few additional test messages, and those were automatically assigned correctly without any issues.
+
+Everything seems to be working as expected now. If you notice anything unusual or run into any anomalies, just let us know and we’ll take a closer look."
+19d2751f00481647,Hiver Support | Adaptedmind.com | AI Tasks & API call in automations,,Automation & Rules,Automation & Rules; Integrations,2,,"Hi Justin,
+
+I’ve reviewed your use case with our engineering team, and I wanted to share some clarity on both aspects you raised.
+
+AI Task-Based Automation (Cancellation Detection)From what we can see, the current behavior—where the automation is triggering for all emails—is likely due to the prompt being too broad and not strictly focused on identifying explicit cancellation intent.
+To improve accuracy, we recommend:
+Refining the prompt to clearly define what qualifies as a cancellation request (e.g., “cancel my subscription,” “please stop my account,” etc.)
+Explicitly outlining what should not be considered a cancellation
+Iterating on the prompt over time based on observed results
+As a safer interim approach (as discussed), adding the reply action to your existing automation that already applies a cancellation tag is a good way to ensure better control.
+
+Configure API Call for Account Cancellation
+Yes, your proposed workflow is supported. You can:
+Detect cancellation intent using AI "
+19d341775789ac31,"Test email, please ignore",diamondere.com,Uncategorized,Uncategorized,2,"okay, thank you.","Test email, please ignore"
+19d2c9e839e99953,Hiver Support | CRM and other questions,grexit.com,Uncategorized,Uncategorized,2,"Hi Vijay,
+
+Thank you for your email. Hope you're doing well.
+
+Please feel free to book a slot using this link at your convenience. We are here 24/7.
+
+Have a nice day ahead!","Hi Vijay,
+
+I am checking in to see if you had the chance to go through my previous email.
+
+If you have any questions, please do not hesitate to contact us.
+
+Have a good day!"
+19d276df05dfa0e1,Hiver Support | Elephantteams.com.au | Issue with Sendmail as,,Bug / Issue,Bug / Issue; Permissions & Users,2,,"Hi Shehan,
+
+I’m following up on my previous email regarding the Send mail as issue.
+
+Just wanted to check if you were able to generate the app password and complete the setup, or if you’re still facing any issues.
+
+Please feel free to share an update whenever you can."
+19d2f9a6fa44bda9,Hiver follow-up | bedandbreakfast.eu,bedandbreakfast.eu,Bug / Issue,Bug / Issue; Trial & Account,2,"Hi Shrinivas,
+
+Thank you for the update. We keep an eye on it!
+
+I also have another questions you can probably help me with. We use
+automations in the Hiver View folders. We've noticed that some colleagues
+see a different number of emails in a folder. For example my colleague had
+a folder with 10 emails and the same folder in my account had 13 emails. Do
+you know what could be causing this issue?
+
+Thank you again for your reply and have a good weekend!","Hi Eelke,
+
+We’re pleased to inform you that our services have now returned to normal following the recent disruption. Our team has been closely monitoring the situation to ensure stability, and all systems are currently functioning as expected. If you continue to experience any issues, please let us know.
+
+We sincerely apologize for the inconvenience caused and appreciate your patience while we worked to resolve this."
+19d2f97b8eb1b058,Hiver follow-up | yardlink.com,yardlink.com,Reports & Analytics,Reports & Analytics; Bug / Issue,2,"*I'm out of office*
+If urgent, please send any and all enquiries using the following details:
+Telephone: *0330 808 8897*
+Email:
+*hire@yardlink.com *
+Thank you for your patience.","Hi Jack,
+
+We’re pleased to inform you that our services have now returned to normal following the recent disruption. Our team has been closely monitoring the situation to ensure stability, and all systems are currently functioning as expected. If you continue to experience any issues, please let us know.
+
+We sincerely apologize for the inconvenience caused and appreciate your patience while we worked to resolve this."
+19d29602c24d8737,Need help,gmail.com,Permissions & Users,Permissions & Users; Trial & Account,2,"Subject: How to Add New Users to Our Hiver Account
+
+Dear Hiver Support Team,
+
+I hope you're doing well. My name is Alex Thompson and I'm the Operations
+Manager at Greenfield Consulting Partners. We've been using Hiver for about
+a year now and it's been great for managing our shared inboxes.
+
+I'm writing because we've recently hired a few new team members and I need
+to add them to our Hiver account. Unfortunately, the colleague who
+originally set everything up has moved to a different role, so I've
+inherited admin responsibilities without much of a handover.
+
+Could you please walk me through how to add new users? Specifically, I'd
+like to know:
+
+Where do I go to add a user — is it through the Hiver sidebar in Gmail or a
+separate admin dashboard? What information do I need to enter for each new
+user, and what does the process look like on their end once I've sent the
+invite? Do they need to install anything or accept an invitation before
+they can start using the platform?
+
+Also, once the","Hello Alex,
+
+Thank you for your inquiry. I am pleased to assist you in setting up your
+new team members.
+
+Below is a concise step-by-step guide to adding users in Hiver:
+
+To add a new user:
+1. Click the Hiver icon in Gmail and navigate to Admin Panel → Users &
+Roles → Add Users.
+2. Enter the team member’s email address, assign a role (such as Member or
+Admin), and select the Shared Inboxes they should access.
+3. Click Save; this will automatically send an invitation email to them.
+
+What happens next:
+They must install the Hiver Chrome extension (if it is not already
+installed). They should log in to Gmail and accept the invitation to join
+your Hiver account.
+
+To confirm their activity:
+Navigate to Admin Panel → Users & Roles → Users to verify their status. You
+can also check their access under Admin Panel → Shared Inboxes →
+Participants.
+
+If you wish, you may enable Auto-join to automatically add users from your
+company domain to selected inboxes in the future.
+
+Please let me know if y"
+19d1ad74cbf439e8,Hiver followup | BIC (Invoice Breakdown),bic.org,Billing & Renewal,Billing & Renewal,2,"Thank you Basit for your time and this email.
+
+I will wait for Saleena to contact me in order to see together about
+invoicing.
+
+Have a nice day!
+
+Jennifer Casado
+Office Manager
+Baha'i International Community
+Rte de Colovrex 16
+1218 Le Grand-Saconnex
+022.798.54.00
+www.bic.org","Hey Jennifer,
+
+Thank you for your time on the call today.
+
+I’ve shared your request for the invoice breakdown with Saleena. She is currently on a short vacation and will be back by Wednesday. She will get back to you by EOD Wednesday.
+
+Rest assured, we’ll get this sorted for you."
+19d0cbb44cb89f8f,Transcript for Chat #1514,hellorache.com,Bug / Issue,Bug / Issue; Reports & Analytics,2,"Hi Aishwarya and Hiver Support Team,
+Thank you for following up on this issue. I accidentally closed the chat window
+earlier.
+My apologies as this is possibly caused by an issue with the platform we use for
+our email templates.
+Thank you very much for the assistance! Have a good one!","Hello Marielle,
+
+No worries at all, and thank you for the update. I’m delighted to hear that the root cause of the issue has been identified.
+
+If you run into any other issues or have questions in the future, we’re always just a message away and happy to help.
+
+Wishing you a great day ahead!"
+19cf53df28f30b61,Analytics Report from 2026-03-01 to 2026-03-16.xlsx,,Reports & Analytics,Reports & Analytics,2,,"FYI
+*--*
+*Regards*
+
+*Jagatdeep Singh*
+*Senior Application Support and Research Engineer, Hiver*
+
+*www.hiverhq.com | help.hiverhq.com
+*"
+19cf5105b4414b8d,Analytics Report from 2026-02-16 to 2026-03-16.xlsx,,Reports & Analytics,Reports & Analytics,2,,"FYI
+*--*
+*Regards*
+
+*Jagatdeep Singh*
+*Senior Application Support and Research Engineer, Hiver*
+
+*www.hiverhq.com | help.hiverhq.com
+*"
+19cfa90e7f21fe5d,[Product Update] Google Cloud: Update to default resource-based CUD sharing setting,google.com,Trial & Account,Trial & Account; Billing & Renewal,2,"We'll enable resource-based CUD sharing by default to maximize savings.
+
+MY CONSOLE
+
+Hello Hiver,
+
+Starting June 16, 2026, the default configuration for resource-based
+Commitment Use Discount (CUD) sharing will change from disabled to enabled.
+This update is designed to maximize savings and reduce underused CUDs
+across your resources.
+
+What you need to know
+
+Key changes:
+
+New billing accounts: All new billing accounts created on or after June 16,
+2026 will have CUD sharing enabled by default.
+Existing billing accounts (no active resource-based CUDs): Accounts that do
+not have active resource-based CUDs as of June 16, 2026, will have their
+default CUD sharing setting updated to enabled.
+Existing billing accounts (with active resource-based CUDs): If you have at
+least one active resource-based CUD on your billing account at the time of
+the change, your current settings will remain unchanged.
+Flexible management: You can enable or disable CUD sharing for your billing
+account at any time u",
+19cd933c7a2da575,Hiver Support | southwestsales.com | Sent email stuck in draft,,Bug / Issue,Bug / Issue,2,,"Hi Cruz,
+
+Thank you for your patience while we reviewed this with our engineering team.
+
+I’m happy to share that the issue has now been resolved. Please check from your end and confirm if everything is working as expected.
+
+If you notice anything unusual or need further assistance, feel free to let us know — we’ll be happy to help."
+19cd490b6ebe494d,Hiver Support | southwestsales.com | Reply button greyed out,,Bug / Issue,Bug / Issue,2,,"Hi Christina,
+
+Thank you for your patience while we looked into this.
+
+Our engineering team identified the issue that was causing the reply button to appear greyed out with the message “Email is being sent. Please wait.” This was happening because the email had entered an intermediate sending state and remained stuck there.
+
+The team has now implemented a fix to handle this scenario, and the issue should no longer occur going forward.
+
+Please feel free to let me know if you notice anything unusual or need any assistance."
+19c0b8a06ecfa11c,Hiver Support | Caseysales.com | Automation Issue,caseysales.com,Automation & Rules,Automation & Rules; Bug / Issue,2,"Good morning! Happy Friday!
+
+So by a funny coincidence - it doesn't look like any of my automations for
+today triggered, including the one I set for this very email thread.
+
+Message ID: <CAMk9cYsJ9ZneEnLe9jKUfiHeP=
+XPm9Dm2fFfbX-4hiSAXRqOTA@mail.gmail.com>
+
+Here's the other one from today:
+
+Message ID: <
+LV8PR22MB59484286CDD0EBFA5A097E0FC844A@LV8PR22MB5948.namprd22.prod.outlook.com","Hi Joe-
+
+Eric here. As discussed on our call today, if there are a few recent examples of this automation not working properly, can you send an example? We will need the message ID, which you can get by clicking on the 3 dots on the upper right of the email>show original>copy the message ID.
+
+Once we have an example or two, Support can take a look for you."
+19cdc1a6d195d69f,Please confirm your email-address,grexit.com,Custom Domain & Setup,Custom Domain & Setup; Trial & Account,2,"Hi Nitesh,
+Please click the button below to verify your email address: Verify
+your emailIf you did not create an account, no further action
+is required. If you are having trouble clicking the Verify Email
+Address button, copy and paste the URL below into your web browser: https://dashboard.ipstack.com/confirm-email?confirmation_key=fcfdd3c5b970b30d80f57c26e3f197f9
+Thank you for choosing ipstack.",
+19cbe24973c41e34,Hiver follow-up | xeniahs.com (Incorrect To: email addresses),,Uncategorized,Uncategorized,2,,"Hi Edlir,
+
+Thank you for your patience while we reviewed this.
+
+Our team has made the necessary changes and removed the three incorrect email addresses that were appearing in the “To:” autocomplete suggestions. These suggestions should no longer appear when composing or replying to emails.
+
+If you happen to notice any other incorrect addresses showing up in the suggestions, please feel free to share them with us and we’ll be happy to take a look."
+19cb8ffaa74277ef,Hiver follow-up | artipoppe.com (Email Templates),,Import & Migration,Import & Migration; Automation & Rules,2,,"Hi Dominique,
+
+Our engineering team has completed the one-time export of your Email Templates from the backend. I’ve attached the CSV file containing the exported templates for your reference."
+19cd2803b31c60c1,Transcript: Chat with marketing@cibo.be #1071,grexit.com,Integrations,Integrations; Trial & Account,2,"Hi Rohan,
+
+FYI please.","Transcript for id: 1071
+
+Visitor: Marketing Cibo (marketing@cibo.be)
+
+Assignee: Shrinivas Badri
+
+Initiated From:
+
+https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Marketing Cibo
+
+09 Mar, 09:16 AM
+
+Can you still integrate Slack with Hiver?
+
+Shrinivas Badri
+
+09 Mar, 09:16 AM
+
+Hi Noa!
+
+Shrinivas Badri
+
+09 Mar, 09:17 AM
+
+Yes, indeed. Hiver does offer an integration with Slack. 👉 https://help.hiverhq.com/communication-apps/slack-hiver-integration
+
+Marketing Cibo
+
+09 Mar, 09:18 AM
+
+Attachment: [
+
+Click here to download
+
+]
+
+Marketing Cibo
+
+09 Mar, 09:18 AM
+
+Attachment: [
+
+Click here to download
+
+]
+
+Marketing Cibo
+
+09 Mar, 09:19 AM
+
+I don't see it where it should be,
+
+Shrinivas Badri
+
+09 Mar, 09:20 AM
+
+I beg your pardon, Noa! Looks like you're on our Hiver Omni platform, where the Slack integration isn't currently available. This feature is only supported in our Gmail product at this time.
+
+Marketing Cibo
+
+09 Mar, 09:23 AM
+
+I started the trial for the omni channel, is it still pos"
+19cd1cb4182927fb,Transcript: Missed Chat with piyushs@aeliyamarine.com #1065,,Billing & Renewal,Billing & Renewal; Bug / Issue,2,,"Hi Vilas,
+
+In reference to the screenshot below and the chat transcript in the trailing email, this customer (Stripe: https://dashboard.stripe.com/acct_0lMqVUuwsNNborWigChG/customers/cus_T6gVvhda3V74lH) keeps encountering the “Your card does not support this type of purchase” error while trying to pay via the Admin Panel. The only way we can get it to work is by manually emailing them the payment link or invoice.
+Is this tied to the RBI regulations on automatic payments? They have expressed frustration over being forced to reach out to Support for assistance with processing payments every month."
+19ccfafd55196aee,Chat with Cory Gordon awaiting response on Hiver  Support,,Uncategorized,Uncategorized,2,,"Thanks,
+Aishwarya Uppal
+Support Advisor | Hiver Support"
+19bb0ac6747e66af,Hiver's AI,pnclearning.com,Uncategorized,Uncategorized,2,"Hi Raghav,
+
+Just wanted to follow up on this.",
+19cce795af40ba58,Transcript for Chat #1054,smile2.fr,Reports & Analytics,Reports & Analytics; Import & Migration,2,"Hello,
+
+It is sadly disappointing since the IA you are using perfectly understands
+French... :(
+
+[image: Cordialement]
+[image: Smile2]
+Dr Jérôme LIPOWICZ
+Chirurgien-Dentiste • FICD
+
+DU Chirurgie et Prothèse Implantologiques
+DU Réparation Juridique du Dommage Corporel
+DU Esthétique du Sourire
+01 43 48 73 43 <+33143487343>
+dr.lipowicz@smile2.fr
+2bis avenue Foch • 94160 Saint-Mandé
+
+[image: icon] www.smile2.fr
+[image: icon] @smile2.fr
+
+Académie de Chirurgie Guidée
+Digital Dentistry Society
+
+⚠️ *LE CABINET DENTAIRE A DÉMÉNAGÉ* ⚠️
+👉 Nouvelle adresse: *2bis avenue Foch à St Mandé* - 1er étage (interphone
+SMILE99)
+🚇 Métro Saint-Mandé (Ligne 1)
+🚌 Bus 86 (Saint-Mandé Tourelle) ou 56 (Mairie de Saint-Mandé)","Hello Dr. Jérôme,
+
+Thank you for writing back, and I completely understand how helpful it would be for the AI to provide responses directly in French.
+
+Since it already recognises and understands emails written in French, having the responses generated in the same language would certainly make your workflow much smoother.
+
+Please rest assured that I will share this feedback with our product team as an important feature enhancement for their consideration. Insights like yours are extremely valuable as we continue improving the AI Copilot experience.
+
+For the time being, the available workaround is to request the response in French each time when prompting the AI to draft a reply. I understand that this does add an extra step on your end, and I truly appreciate your patience while our team continues to enhance the AI capabilities.
+
+If you have any follow-up questions or if there’s anything else I can assist you with, please feel free to let me know. I’d be more than happy to help.
+
+Looki"
+19cc461c42eba267,Hiver Support | Jobelaw.com | Extension Issue,,Bug / Issue,Bug / Issue; Reports & Analytics,2,,"Hello Rigzin,
+
+Building on my earlier note.
+
+Our backend logs indicate that you were able to successfully log back into your Hiver account. Could you please confirm if Hiver is now functioning properly on your end?
+
+Looking forward to your feedback."
+19bdda7ad50aee22,Complimentary cleaning estimate - Palo alto location,accesscommercialcleaningteam.info,Billing & Renewal,Billing & Renewal,2,"Hey GrexIt Team - to follow up, my company cleans companies in the Palo alto area.
+
+Would you explore a different cleaning service if the pricing made sense?
+
+Destiny
+
+Note: You can reply 'no more' if you don't want additional communication from me.",
+19cbdc9fa80db3ad,Test,googlemail.com,Permissions & Users,Permissions & Users; Trial & Account,2,"** Address not found **
+
+Your message wasn't delivered to honterharsha@gmail.com because the address couldn't be found, or is unable to receive mail.
+
+Learn more here: https://support.google.com/mail/?p=NoSuchUser
+
+The response was:
+
+550 5.1.1 The email account that you tried to reach does not exist. Please try double-checking the recipient's email address for typos or unnecessary spaces. For more information, go to https://support.google.com/mail/?p=NoSuchUser a640c23a62f3a-b935a965ef4sor514642766b.5 - gsmtp",Test
+19cb9d815bb2b0ad,Hiver support | omtprints.com | Cross domain SendMailAs setup,,Custom Domain & Setup,Custom Domain & Setup,2,,"Hi Mike,
+
+When you have a moment, could you please book a call with Suhas using the
+link provided? We would like to discuss the cross-domain setup and guide
+you through the next steps.
+
+Here is the booking link:
+https://calendly.com/booktheexpert/30min?month=2022-05"
+19c9a8d0c7fe0d33,Hiver follow-up | prosportinc.com (Slowness),,Bug / Issue,Bug / Issue; Shared Inbox & Email,2,,"Hi Eddie,
+
+Thank you for your patience while our engineering team investigated the latency issues affecting email loading and navigation between conversations for you and other Prosportinc.com users.
+
+I’m pleased to let you know that we identified a long-running task related to message content rendering that was contributing to the delay. We have released an update that should resolve the performance issue.
+
+Please clear your browser cache memory for the update to take effect.
+
+If you observe anything unusual, feel free to let us know.
+
+Appreciate your time and collaboration on this."
+19caddc1e84484fb,ClickUp Workspace addition request,,Reports & Analytics,Reports & Analytics; Permissions & Users,2,,"Hi Shrinivas,
+
+As we discussed, I am closing this request.
+
+Thanks & Regards
+Rajan
+System Administrator"
+19bebb2e47a3ee84,Last day of service,powerpropertygrp.com,Shared Inbox & Email,Shared Inbox & Email; Trial & Account,2,"Good day Lucas,
+
+We will be transitioning to a new software in the next few weeks, which
+steps do we need to take to disconnect our shared inbox?","Hi Victor,
+
+We've noted this with our Billing team.
+
+Once you're ready to retire your Hiver account, you can contact our Support
+team (support@hiverhq.com) on the day you'd like it deleted.
+
+If you'd like to disconnect a specific inbox but keep your account active
+throughout the remainder of the subscription, navigate to the Admin Panel >
+Shared Mailboxes > Click the Trash Can icon to the right hand side of the
+shared mailbox you want to disconnect.
+
+[image: Screenshot 2026-02-26 at 7.12.37 PM.png]
+
+Do you mind if I ask what tool you're migrating to?"
+19c9ae16b42128f1,"[Product Update] Legacy SQL will no longer be available in BigQuery after June 1, 2026",google.com,Permissions & Users,Permissions & Users; Import & Migration,2,"We are restricting new usage of legacy SQL, your projects are not affected,
+so no action is required.
+
+MY CONSOLE
+
+Hello Hiver,
+
+If you are not familiar with legacy SQL or do not consider it relevant to
+your workflow, please disregard this message.
+
+We're writing to inform you that, after June 1, 2026, the legacy SQL
+dialect in BigQuery will transition to a restricted availability mode in
+your organization/projects. Your organization/projects have not used legacy
+SQL since at least November 1, 2025, so we don't expect them to be affected
+by this change.
+
+What's changing?
+
+After June 1, 2026, any queries written in legacy SQL will fail when run in
+your existing organization/projects or any new organizations. If you have
+queries that use legacy SQL, please follow the migration guide to rewrite
+your queries using GoogleSQL.
+
+What you need to do
+
+Our records show that your organization/projects listed in the attachment
+provided have not executed any legacy SQL queries since at least Novemb",
+19c9554daae59098,Hiver Support | Dalessuperstore.com | Chat follow-up,,Bug / Issue,Bug / Issue,2,,"Hi Chris,
+
+Hope you are doing well.
+
+I wanted to follow up on my earlier email to check whether the issue with Hiver is still occurring or if it has been resolved after performing the hard refresh. Your update will help me determine the next steps from our end.
+
+Looking forward to your feedback."
+19c9a209f2590621,[Billing Update] Google Cloud console permissions changes starting end of Mar 2026,google.com,Permissions & Users,Permissions & Users; Billing & Renewal,2,"Update to Billing account permissions to streamline access to payments
+profile.
+
+Google Cloud Platform
+
+MY CONSOLE
+
+Hello Hiver,
+
+We're writing to announce an update that simplifies and streamlines Cloud
+Billing account access to the associated Google payments profiles for users
+who have the “ billing.accounts.updatePaymentInfo ” permission on their
+Cloud Billing account.
+
+This includes users with the Billing Account Administrator role (
+roles/billing.admin ) and those granted this permission via a custom role.
+Please note that this update applies only to Cloud Billing accounts linked
+to an Organization (or Business) Google payments profile. You can verify
+your account type on the Payment settings page in the Cloud Billing console.
+
+This change is part of our ongoing effort to enhance control and
+efficiency, and will roll out at the end of March 2026.
+
+We've provided additional details below to help you understand these
+changes and take any necessary actions.
+
+What you need to know
+
+Cu",
+19c984ad44913617,Transcript: Chat with gladys@winkreports.com #705,grexit.com,Bug / Issue,Bug / Issue; Reports & Analytics,2,Need to replicate it and escalate it.,"Transcript for id: 705
+
+Visitor: Gladys Ensoy (gladys@winkreports.com)
+
+Assignee: Basit Rehman
+
+Initiated From:
+
+https://cdn.hiverhq.com/chat-support/hiver-chat-support.html
+
+Gladys Ensoy
+
+26 Feb, 04:13 AM
+
+My Hiver account keeps on loading. Also, inserting a link to a word sometimes work and sometimes do not.
+
+Basit Rehman
+
+26 Feb, 04:14 AM
+
+Hello Gladys, I am Basit.
+
+Basit Rehman
+
+26 Feb, 04:14 AM
+
+Please provide me more information about this.
+
+Gladys Ensoy
+
+26 Feb, 04:15 AM
+
+Attachment: [
+
+Click here to download
+
+]
+
+Gladys Ensoy
+
+26 Feb, 04:15 AM
+
+Attachment: [
+
+Click here to download
+
+]
+
+Gladys Ensoy
+
+26 Feb, 04:15 AM
+
+I'm stuck to this page for a couple of minutes now
+
+Basit Rehman
+
+26 Feb, 04:16 AM
+
+Please hard refresh your screen.
+
+Use Ctrl + F5 or Ctrl + Shift + R on Windows/Linux, and Cmd + Shift + R on Mac.
+
+Gladys Ensoy
+
+26 Feb, 04:18 AM
+
+All good. How about for the link insertion?
+
+Gladys Ensoy
+
+26 Feb, 04:19 AM
+
+When I tried inserting a link, sometimes it works, sometimes"
+19c994800140b67a,Transcript: Chat with khalidkb7773@gmail.com #706,,Uncategorized,Uncategorized,2,,"Hello there,
+
+FYI"
+19c984ac3a285dca,Your extension Hiver in Gmail: AI-powered customer service platform has received a new review!,google.com,Permissions & Users,Permissions & Users; Bug / Issue,2,"Chrome Web Store
+
+Your extension Hiver in Gmail: AI-powered customer service platform has
+received a new review:
+
+Hady Tariq gave you 5 stars and said:
+""Hi
+I visited your website and I would like to talk to you about ranking.
+I noticed that your website is not ranking and has some issues.
+Our powerful SEO backlinks service offers the best solution to increase
+your website ranking and bring more traffic.
+We are already working with many companies and clients.
+Now I am waiting for your response.
+Official Email: ethanjode@atadevelopers.com""
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19c9629af29229ba,Hiver follow-up | liftschools.org (Automation),,Automation & Rules,Automation & Rules; Shared Inbox & Email,2,,"Hello Gilda,
+
+Hope you’re doing well.
+
+This is Daniel from the Hiver Support Team. I reviewed the logs for the email with Message ID, where the automation did not assign the conversation as expected.
+Upon checking, I can confirm that the automation triggered successfully. Hiver was able to match the sender’s domain with the value in the custom object and the configured tag was applied correctly.
+
+However, the email was not assigned because of the way the Assignee column is set up in your custom object sheet. Currently, only the user’s name is mentioned (and only in the first row). For Hiver to correctly assign the conversation, the Assignee column must contain the user’s email address exactly as it appears in Hiver (for example: name@company.com), and it should be filled in for all relevant rows.
+
+Could you please update the sheet with the correct email address format and test it again?
+
+Let me know once you’ve tried this, and I’ll be happy to review it further if needed."
+19c950c791180c24,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.4.45
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19c922fb102d1b62,100% of budget reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+100% of budget reached
+
+Billing account: Prod Billing
+
+Feb 24, 2026, 4:25 PM
+
+Budget Amount Budget Period
+
+₹10,000.00 Feb 1, 2026 – Feb 28, 2026
+
+Your billing account ""Prod Billing"" has reached 100% of the budget of
+₹10,000.00, for the budget period Feb 1, 2026 through Feb 28, 2026.
+
+Budget Name
+Allowed Services
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Project ID
+grexit.com:manifest-woods-473
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
+19c8a956a3e09d6e,Hiver follow-up | colourgraphics.com (Bulk closure request),,Shared Inbox & Email,Shared Inbox & Email; Permissions & Users,2,,"Hi James,
+
+We were about to proceed with bulk-closing the emails, but it looks like they’ve already been moved to Closed on your end.
+
+Please let us know if there’s anything else we can assist you with."
+19c7c40308277665,Hiver follow-up | mywellbeing.com (Auto Responder),,Shared Inbox & Email,Shared Inbox & Email; Reports & Analytics,2,,"Hi there,
+
+We’ve completed our investigation and, based on our logs, the Auto-Responder was triggered when an external reply resulted in a new conversation being created in the shared inbox.
+
+To ensure we’re fully aligned and to walk you through a few specific examples from our findings, we’d like to review this together and set the right expectations around the behavior.
+
+Please schedule a quick call with our engineering team using the link below so we can go through this in detail and address any questions you may have:
+Click here to schedule a call"
+19c7d9abb1a1fd97,Hiver Support | askoneguide.com | Message-ID Required to Check Gmail Archive Issue,,Bug / Issue,Bug / Issue,2,,"Hi Kate,
+
+Hope my message finds you well. I am following up on my colleague's previous email to check if you got the opportunity to review it.
+In case you have any further questions, please do not hesitate to let us know. We will be happy to assist you in any way we can.
+Looking forward to hearing from you."
+19c7bd4b97cfda9c,Hiver Support | easyhoa.com | Status Change,,Shared Inbox & Email,Shared Inbox & Email; Reports & Analytics,2,,"Hi Jamil,
+
+Thank you for your patience while we looked into this in detail.
+
+We’ve completed our analysis and wanted to share what we found regarding the conversation that did not reopen automatically on Feb 12th.
+
+Our logs confirm that the customer replies on Feb 12th were successfully received in Gmail. However, those replies did not trigger Hiver to reopen the conversation at that time. On further investigation, we observed that multiple emails within the same thread were sent with the same Message-ID. Since Message-IDs are expected to be unique, Hiver treated those replies as already-processed messages and skipped further action for them.
+
+Because of this, the replies did not go through the usual processing flow required to reopen the conversation, which is why the status remained closed until it was manually updated on Feb 20th.
+This behavior is being caused by the third-party SMTP server used to send those emails, which is generating duplicate Message-IDs. While Hiver relies on u"
+19c89380fc9ad86a,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.4.44
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19c786acd4bd46aa,Hiver Support | joval.com.au | Emails not showing up in order,,Shared Inbox & Email,Shared Inbox & Email; Reports & Analytics,2,,"Hi Sandy,
+
+Thank you for your patience while we reviewed this.
+
+I wanted to share an update after checking this with our engineering team. The behavior you’re seeing is expected based on how conversations are currently ordered in Hiver Omni.
+
+In the inbox list, conversations are sorted based on the timestamp of the most recent inbound email (i.e., emails received from external senders). Outbound emails sent by your team from within the conversation do not update the position of the thread in the inbox list.
+
+In this case:
+The conversation shows Feb 19, 03:39 PM in the inbox list, which corresponds to the last inbound email.
+The Feb 20, 10:51 AM timestamp you noticed inside the thread is an outbound email sent by a user, which does not affect the conversation’s position in the inbox.
+
+This is why the conversation didn’t move to the top of the inbox, even though a more recent outbound message exists within the thread.
+
+That said, I understand how this can be confusing and how it could ma"
+19c7735c9de6aba3,Hiver Support | Slateridgefinance.com | Automation Query,,Automation & Rules,Automation & Rules; Custom Domain & Setup,2,,"Hello Caroline,
+
+I just wanted to build on my previous note regarding automations and check whether you had a chance to review it?
+
+If you have any questions or concerns while setting them up on your end, we are always a message away and happy to help.
+
+Looking forward to your feedback."
+19c76fbc592f8b07,Hiver Support | Razvan.work | Scheduled Call,,Bug / Issue,Bug / Issue; Automation & Rules,2,,"Hello Razvan,
+
+I wanted to build on my previous note regarding the scheduled call with Hiver Support for the Automation issue and check if you got the opportunity to review it?
+
+Please feel free to book a time for a screen-sharing call using our calendar link here, and we’ll ensure this is addressed swiftly.
+
+Looking forward to connecting with you soon!"
+19c75fbb12afd24a,Hiver Support | Outfastpropertymanagement.com | Setup Issue,,Reports & Analytics,Reports & Analytics; Shared Inbox & Email,2,,"Hello Jeremy,
+
+I wanted to build on my previous note and check whether you had a chance to try the troubleshooting steps I shared earlier.
+
+If you haven’t had the opportunity yet, no worries at all. We’d be happy to walk through it together. Please feel free to book a time that works best for you for a quick screen-sharing call using our calendar link here, and we’ll ensure this is addressed swiftly.
+
+Looking forward to connecting with you soon!"
+19c7c5373c9b2f6e,test - 111,grexit.com,Uncategorized,Uncategorized,2,tst,"Thanks,
+Aishwarya Uppal
+Support Advisor | Hiver Support"
+19be460ed4bf2eed,Hiver Workflow (Next steps on unassigned conversations) | thecommons.com.au,thecommons.com.au,Reports & Analytics,Reports & Analytics; Shared Inbox & Email,2,"Hi Daniel,
+
+Thanks for your patience. Appreciate the note about the workaround. Is it
+possible to put in a feature request for the status to be visible in this
+way?","Hi Lizzy,
+
+Thank you for your follow-up.
+
+Yes, absolutely I’ll raise this as a feature request with our Product team on your behalf. I completely understand how having the ticket status (Open / Pending, etc.) visible directly in the Team and “Assigned to me” views message list would make supervision and queue management much more efficient.
+
+I'll include your use case around quick-glance visibility for supervisors and agents so the team has full context on the business impact. While I don’t have a timeline to share at the moment, please know that your feedback has been formally logged and will be considered in future updates.
+
+Thanks again for sharing this — feedback like yours genuinely helps shape improvements."
+19c7178e59b698a6,We're validating your Core Web Vitals issue fixes for site hiverhq.com,googlemail.com,Bug / Issue,Bug / Issue; Trial & Account,2,"We're validating your Core Web Vitals issue fixes for site hiverhq.com
+
+Google has started validating your fix of Core Web Vitals issues on your
+site. Specifically, we are checking for 'LCP issue: longer than 4s
+(mobile)', which currently affects 634 pages.
+
+Validation can take a few days; we will send you a message when the process
+is complete. You can monitor the progress of the test by following the link
+below.
+
+See validation flow progress
+
+Message type: [WNC-10030260]
+
+You've received this transactional email because your site is listed in
+Google Search Console. You may unsubscribe from this type of message or add
+partners who should receive messages for this Search Console account
+
+Google LLC, 1600 Amphitheatre Parkway Mountain View, CA 94043",
+19c582ab5b10e13a,Hiver follow-up | crossinghurdles.com,,Uncategorized,Uncategorized,2,,"Hi Rakesh,
+
+FYA please, the AI Team is awaiting your confirmation to enable the feature. Closing this from my end."
+19c678bcb4f35f42,Hiver Support | Onetech.group | Extension Issue,,Bug / Issue,Bug / Issue; Trial & Account,2,,"Hello Devina,
+
+Hope your Tuesday is going well.
+
+I wanted to follow up on my previous message and check whether Alexandra is still experiencing issues with Hiver not loading. If the issue persists, I’d be more than happy to assist further and look into this right away.
+
+Looking forward to your feedback."
+19c66532018d4bcb,Hiver follow-up | puntetese.com,,Trial & Account,Trial & Account; Shared Inbox & Email,2,,"Hi Simone,
+
+Did you get a chance to review my note? Just let me know if you would like to explore any of the suggestions on a quick call – our Calendly is always open."
+19c6a74b79687a24,Next steps for setting up your Shared Inboxes | Pro trial - acousticalfulfillment.com,,Shared Inbox & Email,Shared Inbox & Email; Trial & Account,2,,"Hello Kate,
+
+Thank you for joining the call today. It was a pleasure speaking with you.
+
+I’m glad everything is set up now. If you have any questions about Hiver or need any assistance in the future, please feel free to reach out. I’ll be more than happy to help.
+
+Wishing you a wonderful day!"
+19c57a420edfecab,Hiver follow-up | xeniahs.com,,Permissions & Users,Permissions & Users; Shared Inbox & Email,2,,"Hi Edlir,
+
+Hope you're having a great start to your week. Were you able to resolve look into those authentication and membership updates, or do you need a bit more guidance? Just start a chat here, and we'll take care of the rest."
+19c65827e44b80f6,50% of budget expected to be reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+50% of budget expected to be reached
+
+Billing account: Prod Billing
+
+Feb 16, 2026, 12:12 AM
+
+Budget Amount Budget Period
+
+₹15,000.00 Feb 1, 2026 – Feb 28, 2026
+
+Your billing account ""Prod Billing"" is expected to reach 50% of the budget
+of ₹15,000.00 by the end of the current budget period Feb 1, 2026 through
+Feb 28, 2026.
+
+Budget Name
+Hiver Monthly
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
+19c64a7c191ef26e,Chrome Web Store: Item successfully published,google.com,Reports & Analytics,Reports & Analytics; Permissions & Users,2,"Chrome Web Store
+
+Hi there,
+
+Congratulations! The following item that you submitted for review has been
+successfully published to the Chrome Web Store:
+
+Item ID: fcinnggknmdfkilogcndkgpojpfojeem
+
+Item Name: Hiver in Gmail: AI-powered customer service platform
+
+Item Type: extension
+
+Version: 7.4.43
+
+Visibility: Public
+
+Link to Published Item: Link
+
+You can find additional information about this item on the Chrome Web Store
+Developer Dashboard.
+
+Google
+© 2026 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 , USA
+Email Preferences: You can unsubscribe or change your email preferences
+here.",
+19c4cfbf8c8041fb,Hiver follow-up | storehjul.no (WooCommerce integration),storehjul.no,Integrations,Integrations; Permissions & Users,2,"Hello Harsha G
+
+It is working now, but one have to select email manually, *Screendump 1 *shows
+the default setting, where, for some reason, you choose to send the
+API-reguest to WooCommerce searching for information on our shared mail
+address *post@storehjul.no <post@storehjul.no>*. That makes no sense to me.
+
+[image: bd909580-661c-4d60-8b0d-a62dbb4724c1.png]
+In *screendump 2* I have manually used the dropdown menu under Apps to
+choose the customer's email, and then the API can retrieve the correct data.
+But why show post@storehjul at all? It is the customer's email (in this
+case erling.aune@gmail.com) that should be the default setting for the API
+for retrieving correct information - in my opinion 😊
+
+*Screendump 1*
+[image: image.png]
+
+*Screendump 2*
+[image: image.png]
+
+*It is working now, but if you make customers email (from the order) the
+default email in the woo API it would show the Customer info and the Orders
+info right away, without us having to first choose the correct email.*","Hi Tor,
+
+We’ve just rolled out an update that should address the issue with the WooCommerce integration.
+To make sure the latest changes are applied, please refresh your Gmail page and then check whether you’re able to access the information in the Apps pane on the right.
+
+If anything still looks off, just let us know and we’ll be happy to take another look."
+19c4de27cc1af860,Hiver follow-up | lighthousels.co.uk (Shared Inbox setup),googlemail.com,Custom Domain & Setup,Custom Domain & Setup; Shared Inbox & Email,2,"** Address not found **
+
+Your message wasn't delivered to admin@lighthousels.co.uk because the domain lighthousels.co.uk couldn't be found. Check for typos or unnecessary spaces and try again.
+
+Learn more here: https://support.google.com/mail/?p=BadRcptDomain
+
+The response was:
+
+DNS Error: DNS type 'mx' lookup of lighthousels.co.uk responded with code NXDOMAIN
+Domain name not found: lighthousels.co.uk For more information, go to https://support.google.com/mail/?p=BadRcptDomain","Hi Shak,
+
+It looks like you’ve successfully configured your Shared Inbox using admin@lighthousels.co.uk. To verify the sync, we’ve sent a test message – could you please confirm if you can see it on your end?
+
+We’re around if anything else comes up as you explore Hiver. Always happy to help!"
+19c560c9732bb792,90% of budget expected to be reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+90% of budget expected to be reached
+
+Billing account: Prod Billing
+
+Feb 13, 2026, 12:09 AM
+
+Budget Amount Budget Period
+
+₹15,000.00 Feb 1, 2026 – Feb 28, 2026
+
+Your billing account ""Prod Billing"" is expected to reach 90% of the budget
+of ₹15,000.00 by the end of the current budget period Feb 1, 2026 through
+Feb 28, 2026.
+
+Budget Name
+Hiver Monthly
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
+19c557ac27845a70,50% of budget reached,google.com,Billing & Renewal,Billing & Renewal; Trial & Account,2,"Google Cloud
+
+OPEN CONSOLE
+
+Warning Billing Budget Alert
+
+50% of budget reached
+
+Billing account: Prod Billing
+
+Feb 12, 2026, 9:30 PM
+
+Budget Amount Budget Period
+
+₹10,000.00 Feb 1, 2026 – Feb 28, 2026
+
+Your billing account ""Prod Billing"" has reached 50% of the budget of
+₹10,000.00, for the budget period Feb 1, 2026 through Feb 28, 2026.
+
+Budget Name
+Allowed Services
+
+Billing Account ID
+01BBAF-B991B1-6B4B10
+
+Project ID
+grexit.com:manifest-woods-473
+
+Review your cost details in the reports page.
+
+VIEW BUDGET DETAILS
+
+Google Logo
+
+© 2026 Google LLC
+
+1600 Ampitheatre Parkway, Mountain View, CA 94043
+
+This email was sent to support@grexit.com to update you about important
+information regarding your Google Cloud account.",
